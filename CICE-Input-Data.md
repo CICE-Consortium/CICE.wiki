@@ -116,7 +116,15 @@ inputdata = '/glade/p/cesm/pcwg_dev/'
                   JRA55_gx3_03hr_forcing_2007.nc
                   JRA55_gx3_03hr_forcing_2008.nc
                   JRA55_gx3_03hr_forcing_2009.nc
-       grid/
+          tx1/
+            JRA55/
+               8XDAILY/
+                  JRA55_03hr_forcing_tx1_2005.nc
+                  JRA55_03hr_forcing_tx1_2006.nc
+                  JRA55_03hr_forcing_tx1_2007.nc
+                  JRA55_03hr_forcing_tx1_2008.nc
+                  JRA55_03hr_forcing_tx1_2009.nc
+      grid/
           gx1/
              grid_gx1.bin
              kmt_gx1.bin
@@ -183,7 +191,11 @@ If more than 5 years of gx1 forcing data are required for your work, information
 ### _**Grid files:**_
 The tx3 grid is nominal one-degree resolution on a tripole grid. Grid and kmt file are provided in the grid tar file. Initial conditions for this grid are not yet available.
 
-#
+### _**JRA55 forcing:**_
+JRA55 forcing (Tsujino et. al 2018) files are 8x daily data (every 3hr) by year with the following fields: X-ward wind (wndewd; m/s), Y-ward wind (wndnwd; m/s), Specific Humidity (spchmd; kg/kg), Air Temperature (airtmp; K), Total Precipitation (ttlpcp; kg/(m2*s) ), Downward Surface Longwave (dlwsfc; W/m2), and Downward Surface Shortwave (glbrad; W/m2). As a result, there is no need for monthly files or cloud fraction when using the JRA55 forcing. Five years (2005-2009) of forcing data are available. **If you publish a paper using the JRA55 dataset *please* be sure to cite this paper.** 
+
+_Tsujino, H., S. Urakawa, H. Nakano, R.J. Small, W.M. Kim, S.G. Yeager, et al. (2018). JRA‐55 based surface dataset for driving ocean–sea‐ice models (JRA55‐do). Ocean Modelling. https://doi.org/10.1016/j.ocemod.2018.07.002_
+
 ### FTP from the command line
 The file for generating [50 years of gx1 forcing data](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#core-ii-forcing) is available from an anonymous FTP. You can click the URL listed above or access the file from the command line using the following commands:
 
