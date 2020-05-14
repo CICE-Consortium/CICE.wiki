@@ -21,6 +21,7 @@ File name | size | DOI and download link | compatible code versions | date added
 | CICE gx1 COREII forcing files | 18 Gb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.3731012.svg)](https://doi.org/10.5281/zenodo.3731012) | All | | [link](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#core-ii-forcing) |
 |**tx1 Datasets**| | | | |
 | CICE tx1 grid files | 871 Kb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.3728356.svg)](https://doi.org/10.5281/zenodo.3728356) | CICE6.0.2+ | +9/2019 | [link](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#grid-files) |
+| CICE tx1 JRA55 forcing files | 40 Gb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.3731014.svg)](https://doi.org/10.5281/zenodo.3731014) | CICE6.1.1+ | +5/2020 | [link](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#jra55-forcing-1) |
 
 ### Downloading data from Zenodo
 1. Click on the DOI link from the [file availability table](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#file-availability).
