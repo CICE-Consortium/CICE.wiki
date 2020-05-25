@@ -23,7 +23,7 @@ By:  T. Craig
 
 * Use JRA55 forcing for tx1 grid [#435](https://github.com/CICE-Consortium/CICE/pull/435)
 * Add snow conductivity (ksno) into namelist [#433](https://github.com/CICE-Consortium/CICE/pull/433)
-* Add precision namelist to control real and double precision history files ([#446](https://github.com/CICE-Consortium/CICE/pull/446)
+* Add precision namelist to control real and double precision history files [#446](https://github.com/CICE-Consortium/CICE/pull/446)
 * Upgrades for data assimilation using JEDI [#427](https://github.com/CICE-Consortium/CICE/pull/427)
 * Improved test reporting for suites [#428](https://github.com/CICE-Consortium/CICE/pull/428)
 * Machine updates [#418](https://github.com/CICE-Consortium/CICE/pull/418), [#424](https://github.com/CICE-Consortium/CICE/pull/424), [#432](https://github.com/CICE-Consortium/CICE/pull/432), [#438](https://github.com/CICE-Consortium/CICE/pull/438), [#372](https://github.com/CICE-Consortium/CICE/pull/372), [#447](https://github.com/CICE-Consortium/CICE/pull/447)
