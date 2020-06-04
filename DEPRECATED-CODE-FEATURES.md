@@ -1,6 +1,10 @@
 
 #
-**The following code features are scheduled to be deprecated. They are no longer maintained and will be removed from the code in stages, first by disabling and removing the associated options from namelist but keeping the functionality internally, then removing the associated code completely.  These changes will be made in the first release following the dates given below.**
+The following code features are scheduled to be deprecated. They are no longer maintained and will be removed from the code in two stages:
+1. disable and remove the associated options from namelist but keeping the functionality internally
+2. remove the associated code completely.  
+
+**These changes will be made in the first release following the dates given below.**
 
 _**If you have concerns about these planned changes, please begin a conversation at the [CICE Community Forum](https://xenforo.cgd.ucar.edu/cesm/forums/cice-consortium.146/).**_
 
