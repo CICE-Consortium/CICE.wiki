@@ -38,6 +38,7 @@ By:  T. Craig
 * Add code coverage testing capability [#434](https://github.com/CICE-Consortium/CICE/pull/434), [#436](https://github.com/CICE-Consortium/CICE/pull/436)
 * Update test suite to improve coverage [#447](https://github.com/CICE-Consortium/CICE/pull/447), [#450](https://github.com/CICE-Consortium/CICE/pull/450)
 * Introduced a compiler problem workaround via the cpp INTEL20_WORKAROUND.  This was needed for the upgrade on izumi and will hopefully be removed again after some further investigation [#460](https://github.com/CICE-Consortium/CICE/pull/460)
+* Migrate input data to zenodo [#424](https://github.com/CICE-Consortium/CICE/pull/424)
 * Machine updates including ports to hera intel, orion intel, cheyenne pgi, and cheyenne gnu [#418](https://github.com/CICE-Consortium/CICE/pull/418), [#424](https://github.com/CICE-Consortium/CICE/pull/424), [#432](https://github.com/CICE-Consortium/CICE/pull/432), [#438](https://github.com/CICE-Consortium/CICE/pull/438), [#372](https://github.com/CICE-Consortium/CICE/pull/372), [#447](https://github.com/CICE-Consortium/CICE/pull/447), [#449](https://github.com/CICE-Consortium/CICE/pull/460), [#449](https://github.com/CICE-Consortium/CICE/pull/460)
 
 **Documentation**
