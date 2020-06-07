@@ -28,7 +28,7 @@ By:  T. Craig
 * Add conserv_check namelist to turn on internal conservation checks.  These results in an abort if the internal check does not verify [#450](https://github.com/CICE-Consortium/CICE/pull/450)
 * Add ustar convergence control via a new atmiter_conv namelist variable [#452](https://github.com/CICE-Consortium/CICE/pull/452)
 * Upgrades for data assimilation using JEDI [#427](https://github.com/CICE-Consortium/CICE/pull/427)
-* HYCOM forcing notation [#425](https://github.com/CICE-Consortium/CICE/pull/425)
+* Update HYCOM wind file forcing notation [#425](https://github.com/CICE-Consortium/CICE/pull/425)
 * Add some additional namelist checks and modify namelist checks abort message [#459](https://github.com/CICE-Consortium/CICE/pull/459)
 
 * Add ability to set compile cppdefs via ICE_CPPDEFS variable in the cice.settings file [#448](https://github.com/CICE-Consortium/CICE/pull/448), [#460](https://github.com/CICE-Consortium/CICE/pull/460)
