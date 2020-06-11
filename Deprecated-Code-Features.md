@@ -11,10 +11,10 @@ _**If you have concerns about these planned changes, please begin a conversation
 
 Deprecated functionality | Namelist removal date | Complete removal date | [Namelist flag](https://cice-consortium-cice.readthedocs.io/en/master/user_guide/ug_case_settings.html#table-of-namelist-options) | Namelist value | Doc | Reason | 
 ----|:---:|:---:|---|:---:|:---:|---|
-| upwind advection | 1 July 2020 | 1 Oct 2020 | advection | upwind | [Doc](https://cice-consortium-cice.readthedocs.io/en/master/science_guide/sg_horiztrans.html) | less accurate than the incremental remapping scheme |
-| delta-function ITD | 1 July 2020 | 1 Oct 2020 | kitd | 0 | [Doc](https://cice-consortium-icepack.readthedocs.io/en/master/science_guide/sg_itd.html#ice-thickness-distribution) | less accurate than linear incremental remapping |
-| old ridging participation, redistribution | 1 Sept 2020 | 1 Dec 2020 | krdg_partic <br> krdg_redist | 0 <br> 0 | [Doc](https://cice-consortium-cice.readthedocs.io/en/master/user_guide/ug_implementation.html#choosing-an-appropriate-time-step) | can lead to instabilities |
-| CESM melt ponds | 1 Sept 2020 | 1 Dec 2020 | tr_pond_cesm | true | [Doc](https://cice-consortium-cice.readthedocs.io/en/master/science_guide/sg_tracers.html#tracers) | based on simple, empirical relationships (from SHEBA); other options have more physically based parameterizations |
-| NCAR bulk forcing | 1 Sept 2020 | 1 Dec 2020 | atm_data_type | ncar | [Doc](https://cice-consortium-cice.readthedocs.io/en/cice6.1.1/user_guide/ug_running.html?highlight=forcing#forcing-data) | updating Consortium tests to JRA-55 |
-| COREII forcing | 1 Sept 2020 | 1 Dec 2020 | atm_data_type | LYq | [Doc](https://cice-consortium-cice.readthedocs.io/en/cice6.1.1/user_guide/ug_running.html?highlight=forcing#forcing-data) | updating Consortium tests to JRA-55 |
+| upwind advection | 1 July 2020 | 1 Jan 2020 | advection | upwind | [Doc](https://cice-consortium-cice.readthedocs.io/en/master/science_guide/sg_horiztrans.html) | less accurate than the incremental remapping scheme |
+| delta-function ITD | 1 July 2020 | 1 Jan 2020 | kitd | 0 | [Doc](https://cice-consortium-icepack.readthedocs.io/en/master/science_guide/sg_itd.html#ice-thickness-distribution) | less accurate than linear incremental remapping |
+| old ridging participation, redistribution | 1 Sept 2020 | 1 Mar 2021 | krdg_partic <br> krdg_redist | 0 <br> 0 | [Doc](https://cice-consortium-cice.readthedocs.io/en/master/user_guide/ug_implementation.html#choosing-an-appropriate-time-step) | can lead to instabilities |
+| CESM melt ponds | 1 Sept 2020 | 1 Mar 2021 | tr_pond_cesm | true | [Doc](https://cice-consortium-cice.readthedocs.io/en/master/science_guide/sg_tracers.html#tracers) | based on simple, empirical relationships (from SHEBA); other options have more physically based parameterizations |
+| NCAR bulk forcing | 1 Sept 2020 | 1 Mar 2021 | atm_data_type | ncar | [Doc](https://cice-consortium-cice.readthedocs.io/en/cice6.1.1/user_guide/ug_running.html?highlight=forcing#forcing-data) | updating Consortium tests to JRA-55 |
+| COREII forcing | 1 Sept 2020 | 1 Mar 2021 | atm_data_type | LYq | [Doc](https://cice-consortium-cice.readthedocs.io/en/cice6.1.1/user_guide/ug_running.html?highlight=forcing#forcing-data) | updating Consortium tests to JRA-55 |
 
