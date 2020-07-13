@@ -11,7 +11,7 @@ The column physics portion of the CICE code, 'Icepack', is kept in a separate re
 Information for CICE prior to version 6.
 
 ## Releases  
-[CICE Version Index](https://github.com/CICE-Consortium/CICE/wiki/CICE-Version-Index)   
+[CICE Release Table](https://github.com/CICE-Consortium/CICE/wiki/CICE-Release-Table)   
 Numbered CICE releases since version 6, including documentation.  Each release is available as branches in this repository or as tarballs.
 
 [CICE Recent-Changes](https://github.com/CICE-Consortium/CICE/wiki/CICE-Recent-Changes)    
