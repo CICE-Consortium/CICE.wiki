@@ -1,5 +1,5 @@
 ### [**CICE Home**](https://github.com/CICE-Consortium/CICE/wiki)
-### [**CICE Releases**](https://github.com/CICE-Consortium/CICE/wiki/CICE-Version-Index)
+### [**CICE Release Table**](https://github.com/CICE-Consortium/CICE/wiki/CICE-Release-Table)
 ### [**CICE Recent Changes**](https://github.com/CICE-Consortium/CICE/wiki/CICE-Recent-Changes)
 ### [**CICE Input Data**](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data)
 ### [**Resource Index**](https://github.com/CICE-Consortium/About-Us/wiki/Resource-Index)  
