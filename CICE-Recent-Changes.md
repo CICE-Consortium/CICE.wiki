@@ -14,7 +14,7 @@ By:  T. Craig
 
 **Bug fixes:**
 
-* Update Icepack which includes a snow melt bug fix (https://github.com/CICE-Consortium/Icepack/pull/328) and a fix to aerosols (https://github.com/CICE-Consortium/Icepack/pull/330). [#499](https://github.com/CICE-Consortium/CICE/pull/499).  **These fixes will probably change answers but not science.**
+* Update Icepack which includes a snow melt bug fix (https://github.com/CICE-Consortium/Icepack/pull/328) and a fix to aerosols (https://github.com/CICE-Consortium/Icepack/pull/330). **These fixes will probably change answers but not science.** [#499](https://github.com/CICE-Consortium/CICE/pull/499)
 * Remove iblk from write statements; fix cpp NEMO_IN_CICE [#463](https://github.com/CICE-Consortium/CICE/pull/463).  This does not affect answers.
 * OMP bug fixes. [#478](https://github.com/CICE-Consortium/CICE/pull/478).  This fixes some failing BGC tests with a PGI compiler, but does not change answers.
 
