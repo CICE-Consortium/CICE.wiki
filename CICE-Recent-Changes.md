@@ -2,7 +2,7 @@
  
 ## 
 
-Date of last update:  28 July 2020
+Date of last update:  13 Aug 2020
 
 By:  T. Craig
 
@@ -14,19 +14,24 @@ By:  T. Craig
 
 **Bug fixes:**
 
+* Update Icepack which includes a snow melt bug fix (https://github.com/CICE-Consortium/Icepack/pull/328) and a fix to aerosols (https://github.com/CICE-Consortium/Icepack/pull/330). [#499](https://github.com/CICE-Consortium/CICE/pull/499).  **These fixes will probably change answers but not science.**
 * Remove iblk from write statements; fix cpp NEMO_IN_CICE [#463](https://github.com/CICE-Consortium/CICE/pull/463).  This does not affect answers.
 * OMP bug fixes. [#478](https://github.com/CICE-Consortium/CICE/pull/478).  This fixes some failing BGC tests with a PGI compiler, but does not change answers.
 
 **Enhancements:**
 
+* Generalize sw_redist implementation in Icepack (https://github.com/CICE-Consortium/Icepack/pull/326), so it can be turned on with both ktherm=1 (Bitz/Lipscomb) and ktherm=2 (mushy-layer).  By default, the sw_redist is now off.  In the prior implementation, it was on with ktherm=1 and off with ktherm=2.  **This change is bit-for-bit with prior results if the namelist are set consistently.** [#497](https://github.com/CICE-Consortium/CICE/pull/497)
+* Compute and add ability to send shortwave penetration by radiation category [#495](https://github.com/CICE-Consortium/CICE/pull/495), [#500](https://github.com/CICE-Consortium/CICE/pull/500)
+* Add ability to define some cice options by default using .cice_set and add some warning messages when multiple cice_setup options conflict.  Change results reporting and code coverage so it clones with --depth=1 only [#494](https://github.com/CICE-Consortium/CICE/pull/494)
+* Clean up and document C Preprocessor (CPP) flags [#490](https://github.com/CICE-Consortium/CICE/pull/490), [#496](https://github.com/CICE-Consortium/CICE/pull/496)
 * Add restart_coszen namelist to write extra field to restart files [#480](https://github.com/CICE-Consortium/CICE/pull/480)
 * Addition of fswthru by components [#479](https://github.com/CICE-Consortium/CICE/pull/479)
 * Add `Pstar` and `Cstar` to namelist [#475](https://github.com/CICE-Consortium/CICE/pull/475) [#477](https://github.com/CICE-Consortium/CICE/pull/477)
-* Verbose diagnostic output for model configuration [#468](https://github.com/CICE-Consortium/CICE/pull/468) [#488](https://github.com/CICE-Consortium/CICE/pull/488)
+* Verbose diagnostic output for model configuration [#468](https://github.com/CICE-Consortium/CICE/pull/468) [#488](https://github.com/CICE-Consortium/CICE/pull/488), [#494](https://github.com/CICE-Consortium/CICE/pull/494)
 * Allow for read of tlat, tlon, anglet with popgrid [#463](https://github.com/CICE-Consortium/CICE/pull/463)
 * Optionally rotate wind/stress from to computational grid (from true north) [#473](https://github.com/CICE-Consortium/CICE/pull/473).  Set via new namelist, rotate_wind, with default set to true.  This default is consistent with prior implementation.
 * Changes to the nuopc/dmi driver.  Allow for coupling to both nemo and hycom in the nuopc/dmi driver [#474](https://github.com/CICE-Consortium/CICE/pull/474).  
-* Changes to the nuopc/cmeps driver  [#478](https://github.com/CICE-Consortium/CICE/pull/478) [#480](https://github.com/CICE-Consortium/CICE/pull/480)
+* Changes to the nuopc/cmeps driver  [#478](https://github.com/CICE-Consortium/CICE/pull/478), [#480](https://github.com/CICE-Consortium/CICE/pull/480), [#500](https://github.com/CICE-Consortium/CICE/pull/500)
 * Update the Makefile to support compilation of CICE into a library, use of external ESMF, and DEPFILE [#478](https://github.com/CICE-Consortium/CICE/pull/478)
 * Add MACHINFO and ENVINFO to env files [#466](https://github.com/CICE-Consortium/CICE/pull/466)
 * Add lcov code coverage tool [#467](https://github.com/CICE-Consortium/CICE/pull/467) [#470](https://github.com/CICE-Consortium/CICE/pull/470)
