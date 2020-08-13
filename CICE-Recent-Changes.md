@@ -15,8 +15,8 @@ By:  T. Craig
 **Bug fixes:**
 
 * Update Icepack which includes a snow melt bug fix (https://github.com/CICE-Consortium/Icepack/pull/328) and a fix to aerosols (https://github.com/CICE-Consortium/Icepack/pull/330). **These fixes will probably change answers but not science.** [#499](https://github.com/CICE-Consortium/CICE/pull/499)
-* Remove iblk from write statements; fix cpp NEMO_IN_CICE [#463](https://github.com/CICE-Consortium/CICE/pull/463).  This does not affect answers.
-* OMP bug fixes. [#478](https://github.com/CICE-Consortium/CICE/pull/478).  This fixes some failing BGC tests with a PGI compiler, but does not change answers.
+* Remove iblk from write statements; fix cpp NEMO_IN_CICE.  This does not affect answers.  [#463](https://github.com/CICE-Consortium/CICE/pull/463)
+* OMP bug fixes. This fixes some failing BGC tests with a PGI compiler, but does not change answers.  [#478](https://github.com/CICE-Consortium/CICE/pull/478)
 
 **Enhancements:**
 
@@ -29,7 +29,7 @@ By:  T. Craig
 * Add `Pstar` and `Cstar` to namelist [#475](https://github.com/CICE-Consortium/CICE/pull/475) [#477](https://github.com/CICE-Consortium/CICE/pull/477)
 * Verbose diagnostic output for model configuration [#468](https://github.com/CICE-Consortium/CICE/pull/468) [#488](https://github.com/CICE-Consortium/CICE/pull/488), [#494](https://github.com/CICE-Consortium/CICE/pull/494)
 * Allow for read of tlat, tlon, anglet with popgrid [#463](https://github.com/CICE-Consortium/CICE/pull/463)
-* Optionally rotate wind/stress from to computational grid (from true north) [#473](https://github.com/CICE-Consortium/CICE/pull/473).  Set via new namelist, rotate_wind, with default set to true.  This default is consistent with prior implementation.
+* Optionally rotate wind/stress from to computational grid (from true north). Set via new namelist, rotate_wind, with default set to true.  This default is consistent with prior implementation.  [#473](https://github.com/CICE-Consortium/CICE/pull/473)
 * Changes to the nuopc/dmi driver.  Allow for coupling to both nemo and hycom in the nuopc/dmi driver [#474](https://github.com/CICE-Consortium/CICE/pull/474).  
 * Changes to the nuopc/cmeps driver  [#478](https://github.com/CICE-Consortium/CICE/pull/478), [#480](https://github.com/CICE-Consortium/CICE/pull/480), [#500](https://github.com/CICE-Consortium/CICE/pull/500)
 * Update the Makefile to support compilation of CICE into a library, use of external ESMF, and DEPFILE [#478](https://github.com/CICE-Consortium/CICE/pull/478)
