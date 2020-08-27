@@ -1,4 +1,4 @@
-version | release page | repository | documentation | DOI | test results and <br> sample output | 
+version | release page | repository | documentation | DOI | test results and<br>sample output | 
 ----|:---:|:---:|:---:|---|---|
 | **master** | | [repo](https://github.com/CICE-Consortium/CICE) | [html](http://cice-consortium-cice.readthedocs.io/en/master/), [pdf](https://media.readthedocs.org/pdf/cice-consortium-cice/master/cice-consortium-cice.pdf)  |  |  |
 | **CICE6.1.3**<br>2020-Aug-27 | [release](https://github.com/CICE-Consortium/CICE/releases/tag/CICE6.1.3) | [repo](https://github.com/CICE-Consortium/CICE/tree/CICE6.1.3) | [html](http://cice-consortium-cice.readthedocs.io/en/cice6.1.3/), [pdf](https://media.readthedocs.org/pdf/cice-consortium-cice/cice6.1.3/cice-consortium-cice.pdf)  | TBD |[tests](https://github.com/CICE-Consortium/Test-Results/wiki/CICE6.1.3), [output](https://github.com/CICE-Consortium/CICE/wiki/CICE-6.0.2-Sample-Output)|
