@@ -18,3 +18,6 @@ By:  T. Craig
 
 **Documentation**
 
+- Fix ice strength documentation [#513](https://github.com/CICE-Consortium/CICE/pull/513)
+
+
