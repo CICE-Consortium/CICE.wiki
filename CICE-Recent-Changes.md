@@ -21,11 +21,17 @@ By:  T. Craig
 
 **Enhancements:**
 
+- Fix undefined tmpstr2 in ice_init [#532](https://github.com/CICE-Consortium/CICE/pull/532)
+- Check additional return codes in the bfbcomp testing tool to improve test reporting [#532](https://github.com/CICE-Consortium/CICE/pull/532)
+- Remove keys_ CPPs.  These were being used to define the global MPI communicator inside CICE. The MPI communicator should be passed thru the init_communicate interface instead.  **This may affect Oasis, NEMO, and other applications**.  [#532](https://github.com/CICE-Consortium/CICE/pull/532)
 - Add 4 new distinct shortwave variables in the call to scale_fluxes. [#515](https://github.com/CICE-Consortium/CICE/pull/515)
 - Update machine ports.  Add -no-wrap-margin for ECCC machines compiling with intel ([#522](https://github.com/CICE-Consortium/CICE/pull/528).  Add machine freya [#517](https://github.com/CICE-Consortium/CICE/pull/528).  
 
 **Documentation**
 
+- Add porting links to the quickstart user guide [#532](https://github.com/CICE-Consortium/CICE/pull/532)
+- Add aliases documentation to user guide [#532](https://github.com/CICE-Consortium/CICE/pull/532)
+- Remove CPP keys_ documentation [#532](https://github.com/CICE-Consortium/CICE/pull/532)
 - Add documentation for the implicit vp solver [#491](https://github.com/CICE-Consortium/CICE/pull/491)
 - Fix ice strength documentation [#513](https://github.com/CICE-Consortium/CICE/pull/513)
 
