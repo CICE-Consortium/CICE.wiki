@@ -26,6 +26,7 @@ By:  T. Craig
 
 **Documentation**
 
+- Add documentation for the implicit vp solver [#491](https://github.com/CICE-Consortium/CICE/pull/491)
 - Fix ice strength documentation [#513](https://github.com/CICE-Consortium/CICE/pull/513)
 
 
