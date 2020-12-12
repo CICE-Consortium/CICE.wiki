@@ -2,7 +2,7 @@
  
 ## 
 
-Date of last update:  23 Nov 2020
+Date of last update:  11 Dec 2020
 
 By:  T. Craig
 
@@ -16,11 +16,17 @@ By:  T. Craig
 
 **Bug fixes:**
 
+- Update Icepack to Icepack1.2.4.  This includes two bug fixes.  First, a duplicate and slightly different definition of floeshape was fixed.  **This will change answers slightly but only for fsd cases**.  Second, the convergence check of Z/L, ustar, tstar, and qstar in atmo_boundary_layer was fixed.  **This may change answers but shouldn't affect science**.  [#540](https://github.com/CICE-Consortium/CICE/pull/540)
 - Fix an error in the masked halo update that was introduced in [#491](https://github.com/CICE-Consortium/CICE/pull/491).  This bug was on master only for 3 days, and it only affects padded decompositions.  [#517](https://github.com/CICE-Consortium/CICE/pull/517)
 - Fix computation of stresses used in box2001 forcing by multiplying by ice concentrations correctly.  **This changes answers but only for box2001 forcing cases**.  [#525](https://github.com/CICE-Consortium/CICE/pull/525), [#526](https://github.com/CICE-Consortium/CICE/pull/526)
 
 **Enhancements:**
 
+- Update the verbose log output to improve formatting and fix a few issues [#540](https://github.com/CICE-Consortium/CICE/pull/540)
+- Move sw_redist, sw_frac, sw_dtemp from the thermo to the shortwave namelist [#540](https://github.com/CICE-Consortium/CICE/pull/540)
+- Update the timeseries plotting scripts, timeseries.csh and timeseries.py to improve data extraction from the log file [#539](https://github.com/CICE-Consortium/CICE/pull/539)
+- Add floediam and hfrazilmin to CICE namelist [#536](https://github.com/CICE-Consortium/CICE/pull/536)
+- Reintroduce upwind advection.  This had been deprecated a few months ago. [#535](https://github.com/CICE-Consortium/CICE/pull/535)
 - Fix undefined tmpstr2 in ice_init [#532](https://github.com/CICE-Consortium/CICE/pull/532)
 - Check additional return codes in the bfbcomp testing tool to improve test reporting [#532](https://github.com/CICE-Consortium/CICE/pull/532)
 - Remove keys_ CPPs.  These were being used to define the global MPI communicator inside CICE. The MPI communicator should be passed thru the init_communicate interface instead.  **This may affect Oasis, NEMO, and other applications**.  [#532](https://github.com/CICE-Consortium/CICE/pull/532)
