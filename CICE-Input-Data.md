@@ -20,6 +20,7 @@ File name | size | DOI and download link | compatible code versions | date added
 | CICE gx1 JRA55 forcing files by year | 38 Gb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.4601646.svg)](https://doi.org/10.5281/zenodo.4601646) | CICE6.1.1+ | +3/2020 | [link](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#jra55-forcing-1) |
 | CICE gx1 WOA forcing files | 17 Mb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.3728600.svg)](https://doi.org/10.5281/zenodo.3728600) | All | | [link](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#woa-forcing) |
 | CICE gx1 COREII forcing files | 18 Gb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.3731012.svg)](https://doi.org/10.5281/zenodo.3731012) | All | | [link](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#core-ii-forcing) |
+| CESM Slab ocean forcing | | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.4633898.svg)](https://doi.org/10.5281/zenodo.4633898) | CICE6.1+ | +3/2021 | [link](https://doi.org/10.5281/zenodo.4633898) |
 |**tx1 Datasets**| | | | |
 | CICE tx1 grid files | 871 Kb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.3728356.svg)](https://doi.org/10.5281/zenodo.3728356) | CICE6.0.2+ | +9/2019 | [link](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#grid-files) |
 | CICE tx1 JRA55 forcing files | 18 Gb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.3822650.svg)](https://doi.org/10.5281/zenodo.3822650) | CICE6.1.1+ | +5/2020 | [link](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#jra55-forcing-1) |
@@ -79,6 +80,9 @@ inputdata = '/glade/p/cesm/pcwg_dev/'
    CICE_data/
        forcing/
          gx1/
+            CESM/
+               MONTHLY/
+                  ocean_forcing_clim_2D_gx1.nc
             COREII/
                4XDAILY/
                   u_10*.data
@@ -141,6 +145,7 @@ inputdata = '/glade/p/cesm/pcwg_dev/'
           tx1/
              grid_tx1.bin
              kmt_tx1.bin
+             tx1_bathy.nc
        ic/
           gx1/
              iced_gx1_v5.nc
@@ -187,6 +192,11 @@ COREII (Large and Yeager 2009) of forcing data for five years (2005-2009) are av
 
 _Large, W.G. and S.G. Yeager (2009).The global climatology of an interannually varying air-sea flux data set. Climate Dynamics, 33, 341-364. https://doi.org/10.1007/s00382-008-0441-3_
 
+#### _**CESM Slab Ocean Model Forcing:**_
+This forcing was derived from the CESM1 Large Ensemble piControl run (Kay et al. 2015 from years 402--1503. A monthly mean climatology is created for mixed-layer depth and q-flux forcing from the POP ocean component.
+
+_Kay, J. E., Deser, C., Phillips, A., Mai, A., Hannay, C., Strand, G., Arblaster, J., Bates, S., Danabasoglu, G., Edwards, J., Holland, M. Kushner, P., Lamarque, J.-F., Lawrence, D., Lindsay, K., Middleton, A., Munoz, E., Neale, R., Oleson, K., Polvani, L., and M. Vertenstein (2015), The Community Earth System Model (CESM) Large Ensemble Project: A Community Resource for Studying Climate Change in the Presence of Internal Climate Variability, Bulletin of the American Meteorological Society, doi: 10.1175/BAMS-D-13-00255.1, 96, 1333-1349_
+ 
 #### _**Additional Years:**_
 If more than 5 years of gx1 forcing data are required for your work, information and instructions about how users can generate 50 years of forcing data can also be found at ftp://ftp.cgd.ucar.edu/archive/Model-Data/CICE/gx1_50yr_scrip.tar.gz. These data will not be arranged in the directory structure described below and the user is responsible for arranging files appropriately.  The Consortium recommends against using the stand-alone configuration for scientific studies.  See the [FAQ](https://github.com/CICE-Consortium/About-Us/wiki/FAQ-(Frequently-Asked-Questions)#stand-alone-configuration-and-forcing).
 
