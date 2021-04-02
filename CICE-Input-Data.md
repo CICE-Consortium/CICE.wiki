@@ -15,7 +15,7 @@ File name | size | DOI and download link | compatible code versions | date added
 | CICE gx3 WW3 forcing files | 2.9 Mb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.3728360.svg)](https://doi.org/10.5281/zenodo.3728360) | CICE6.1.0+ | +12/2019 | [link](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#ww3-forcing) |
 | CICE gx3 NCAR_bulk forcing files | 428 Mb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.3728362.svg)](https://doi.org/10.5281/zenodo.3728362) | All | | [link](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#ncar_bulk-forcing) |
 |**gx1 Datasets**| | | | |
-| CICE gx1 grid and initial condition files | 231 Mb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.4660164.svg)](https://doi.org/10.5281/zenodo.4660164) | All | | [link](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#grid-and-initial-condition-files) |
+| CICE gx1 grid and initial condition files | 231 Mb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.4660164.svg)](https://doi.org/10.5281/zenodo.4660164) | CICE6.1.1+ | | [link](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#grid-and-initial-condition-files) |
 | CICE gx1 JRA55 forcing files | 38 Gb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.3731014.svg)](https://doi.org/10.5281/zenodo.3731014) | CICE6.1.1+ | +3/2020 | [link](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#jra55-forcing-1) |
 | CICE gx1 JRA55 forcing files by year | 38 Gb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.4601646.svg)](https://doi.org/10.5281/zenodo.4601646) | CICE6.1.1+ | +3/2020 | [link](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#jra55-forcing-1) |
 | CICE gx1 WOA forcing files | 17 Mb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.3728600.svg)](https://doi.org/10.5281/zenodo.3728600) | All | | [link](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#woa-forcing) |
@@ -149,6 +149,18 @@ inputdata = '/glade/p/cesm/pcwg_dev/'
        ic/
           gx1/
              iced_gx1_v5.nc
+             iced_gx1_v6.2005-01-01.nc
+             iced_gx1_v6.2005-02-01.nc
+             iced_gx1_v6.2005-03-01.nc
+             iced_gx1_v6.2005-04-01.nc
+             iced_gx1_v6.2005-05-01.nc
+             iced_gx1_v6.2005-06-01.nc
+             iced_gx1_v6.2005-07-01.nc
+             iced_gx1_v6.2005-08-01.nc
+             iced_gx1_v6.2005-09-01.nc
+             iced_gx1_v6.2005-10-01.nc
+             iced_gx1_v6.2005-11-01.nc
+             iced_gx1_v6.2005-12-01.nc
           gx3/
             iced_gx3_v5.nc
 ```
