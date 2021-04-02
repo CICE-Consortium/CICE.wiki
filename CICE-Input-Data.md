@@ -10,7 +10,8 @@ A guide to the [directory structure](https://github.com/CICE-Consortium/CICE/wik
 File name | size | DOI and download link | compatible code versions | date added(+)/ deprecated(-) | file description |
 ----|:---:|:---:|:---:|:---:|:---:|
 |**gx3 Datasets**| | | | | |
-| CICE gx3 grid and initial condition files | 2.7 Mb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.3728358.svg)](https://doi.org/10.5281/zenodo.3728358) | All | | [link](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#grid-and-initial-condition-files) |
+| CICE gx3 grid and initial condition files | 27 Mb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.4660174.svg)](https://doi.org/10.5281/zenodo.4660174)
+| CICE6.1.1+ | | [link](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#grid-and-initial-condition-files) |
 | CICE gx3 JRA55 forcing files | 3.7 Gb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.3728364.svg)](https://doi.org/10.5281/zenodo.3728364) | CICE6.0.2+ | +10/2019 | [link](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#jra55-forcing) |
 | CICE gx3 WW3 forcing files | 2.9 Mb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.3728360.svg)](https://doi.org/10.5281/zenodo.3728360) | CICE6.1.0+ | +12/2019 | [link](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#ww3-forcing) |
 | CICE gx3 NCAR_bulk forcing files | 428 Mb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.3728362.svg)](https://doi.org/10.5281/zenodo.3728362) | All | | [link](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#ncar_bulk-forcing) |
@@ -162,7 +163,19 @@ inputdata = '/glade/p/cesm/pcwg_dev/'
              iced_gx1_v6.2005-11-01.nc
              iced_gx1_v6.2005-12-01.nc
           gx3/
-            iced_gx3_v5.nc
+             iced_gx3_v5.nc
+             iced_gx3_v6.2005-01-01.nc
+             iced_gx3_v6.2005-02-01.nc
+             iced_gx3_v6.2005-03-01.nc
+             iced_gx3_v6.2005-04-01.nc
+             iced_gx3_v6.2005-05-01.nc
+             iced_gx3_v6.2005-06-01.nc
+             iced_gx3_v6.2005-07-01.nc
+             iced_gx3_v6.2005-08-01.nc
+             iced_gx3_v6.2005-09-01.nc
+             iced_gx3_v6.2005-10-01.nc
+             iced_gx3_v6.2005-11-01.nc
+             iced_gx3_v6.2005-12-01.nc
 ```
 
 # Descriptions of Tar files
