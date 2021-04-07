@@ -28,12 +28,13 @@ By:  T. Craig
 **Enhancements:**
 - Improve maxblocks internal computation and add some additional debugging checks as well as a namelist flag [#587](https://github.com/CICE-Consortium/CICE/pull/587)
 - Add JRA55 dataset generation tool and add documentation [#582](https://github.com/CICE-Consortium/CICE/pull/582)
-- Update Icepack to newer version [#580](https://github.com/CICE-Consortium/CICE/pull/580)
+- Update Icepack to newer version [#580](https://github.com/CICE-Consortium/CICE/pull/580), [#590](https://github.com/CICE-Consortium/CICE/pull/590)
 - Change landfast ice parameter value to published value [#574](https://github.com/CICE-Consortium/CICE/pull/574)
 - Adjust emissivity to 0.985, set default NBGCLYR=1 [#553](https://github.com/CICE-Consortium/CICE/pull/553)
 - Add test for zsalinity parameterization [#548](https://github.com/CICE-Consortium/CICE/pull/548)
 - Add automated Github Actions testing on Pull Requests and Pushes to master and releases [#555](https://github.com/CICE-Consortium/CICE/pull/555), Update github Actions automated testing script [#586](https://github.com/CICE-Consortium/CICE/pull/586)
 - Update color labels in test reporting script [#586](https://github.com/CICE-Consortium/CICE/pull/586)
+- Update conda macos port [#590](https://github.com/CICE-Consortium/CICE/pull/590)
 - Port to Compy [#581](https://github.com/CICE-Consortium/CICE/pull/581)
 
 **Documentation**
