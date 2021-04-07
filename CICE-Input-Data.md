@@ -24,7 +24,7 @@ File name | size | DOI and download link | compatible code versions | date added
 |**tx1 Datasets**| | | | |
 | CICE tx1 grid and initial condition files | 871 Kb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.4670721.svg)](https://doi.org/10.5281/zenodo.4670721) | CICE6.0.2+ | +5/2020 | [link](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#grid-files) |
 | CICE tx1 JRA55 forcing files | 18 Gb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.3822650.svg)](https://doi.org/10.5281/zenodo.3822650) | CICE6.1.1+ | +5/2020 | [link](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#jra55-forcing-1) |
-| CICE tx1 JRA55 forcing files by year| 18 Gb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.4495069.svg)](https://doi.org/10.5281/zenodo.4495069) | CICE6.1.1+ | +5/2020 | [link](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#jra55-forcing-1) |
+| CICE tx1 JRA55 forcing files by year| 18 Gb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.4495069.svg)](https://doi.org/10.5281/zenodo.4495070) | CICE6.1.1+ | +5/2020 | [link](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#jra55-forcing-1) |
 
 ### Downloading data from Zenodo
 1. Click on the DOI link from the [file availability table](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#file-availability).
