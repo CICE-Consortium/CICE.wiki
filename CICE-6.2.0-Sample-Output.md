@@ -10,6 +10,8 @@ Prior model output can be found here:
 
 ## CICE Standalone Model
 
+* Available Soon
+
 ## CICE6.2 coupled in RASM Regional Arctic Climate Model
 
 Seasonal mean sea ice thickness in RASM from a 40 year simulation spanning 1980 to 2019.
