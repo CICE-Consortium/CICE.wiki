@@ -14,7 +14,7 @@ Prior model output can be found here:
 
 ## CICE Standalone Model
 
-* Available Soon
+* Coming Soon
 
 ## CICE6.2 coupled in RASM Regional Arctic Climate Model
 
