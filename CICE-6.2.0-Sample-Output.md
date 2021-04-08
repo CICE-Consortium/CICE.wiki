@@ -5,7 +5,7 @@ This sample output is applicable for the CICE version 6.2.0 release and subseque
 created for that release.
 
 * [CICE version 6.2.0 - standalone gx1 JRA55 forcing](https://github.com/CICE-Consortium/CICE/wiki/CICE-6.2.0-Sample-Output#CICE-Standalone-Model)
-* [CICE version 6.2.0 - couple RASM model](https://github.com/CICE-Consortium/CICE/wiki/CICE-6.2.0-Sample-Output#cice62-coupled-in-rasm-regional-arctic-climate-model)
+* [CICE version 6.2.0 - coupled RASM model output](https://github.com/CICE-Consortium/CICE/wiki/CICE-6.2.0-Sample-Output#cice62-coupled-in-rasm-regional-arctic-climate-model)
 
 Prior model output can be found here:
 
