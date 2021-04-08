@@ -2,3 +2,13 @@
 
 ## Contents
 This sample output is applicable for the CICE version 6.2.0 release and subsequent model releases in which the results are not statistically different from the previous release. When a release has statistically different results, as shown by our testing suite, new sample output will be created for that release.
+
+Prior model output can be found here:
+
+* [CICE version 6.0.2 - gx1 JRA55 forcing](https://github.com/CICE-Consortium/CICE/wiki/CICE-6.0.2-Sample-Output)
+* [CICE version 6.0.0 - all sample output](https://github.com/CICE-Consortium/CICE/wiki/CICE-6.0.0-Sample-Output)
+
+## CICE Standalone Model
+
+## CICE6.2 coupled in RASM Regional Arctic Climate Model
+
