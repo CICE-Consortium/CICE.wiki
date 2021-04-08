@@ -12,3 +12,21 @@ Prior model output can be found here:
 
 ## CICE6.2 coupled in RASM Regional Arctic Climate Model
 
+Seasonal mean sea ice thickness in RASM from a 40 year simulation spanning 1980 to 2019.
+
+JFM:
+
+[[images/CICE6_2_JFM_1980_2019_ice_thickness.png]]
+
+AMJ:
+
+[[images/CICE6_2_AMJ_1980_2019_ice_thickness.png]]
+
+JAS:
+
+[[images/CICE6_2_JAS_1980_2019_ice_thickness.png]]
+
+OND:
+
+[[images/CICE6_2_OND_1980_2019_ice_thickness.png]]
+
