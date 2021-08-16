@@ -15,7 +15,7 @@ File name | size | DOI and download link | compatible code versions | date added
 | CICE gx3 WW3 forcing files | 2.9 Mb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.3728360.svg)](https://doi.org/10.5281/zenodo.3728360) | CICE6.1.0+ | +12/2019 | [more info](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#ww3-forcing) |
 | CICE gx3 NCAR_bulk forcing files | 428 Mb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.3728362.svg)](https://doi.org/10.5281/zenodo.3728362) | All | | [more info](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#ncar_bulk-forcing) |
 |**gx1 Datasets**| | | | |
-| CICE gx1 grid and initial condition files | 231 Mb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.4670585.svg)](https://doi.org/10.5281/zenodo.4670585) | CICE6.1.1+ | +04/2021 | [more info](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#grid-and-initial-condition-files-1) |
+| CICE gx1 grid and initial condition files | 231 Mb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.5208241.svg)](https://doi.org/10.5281/zenodo.5208241) | CICE6.2+ | +08/2021 | [more info](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#grid-and-initial-condition-files-1) |
 | CICE gx1 JRA55 forcing files | 38 Gb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.3731014.svg)](https://doi.org/10.5281/zenodo.3731014) | CICE6.1.1+ | +3/2020 | [more info](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#jra55-forcing-1) |
 | CICE gx1 JRA55 forcing files by year | 38 Gb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.4601646.svg)](https://doi.org/10.5281/zenodo.4601646) | CICE6.1.1+ | +3/2020 | [more info](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#jra55-forcing-1) |
 | CICE gx1 WOA forcing files | 17 Mb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.3728600.svg)](https://doi.org/10.5281/zenodo.3728600) | All | | [more info](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#woa-forcing) |
@@ -133,11 +133,14 @@ inputdata = '/glade/p/cesm/pcwg_dev/'
                   JRA55_03hr_forcing_tx1_2007.nc
                   JRA55_03hr_forcing_tx1_2008.nc
                   JRA55_03hr_forcing_tx1_2009.nc
+          snicar_drdt_bst_fit_60_c04262019.nc
+          snicar_optics_5bnd_snow_and_aerosols.nc
       grid/
           gx1/
              grid_gx1.bin
              kmt_gx1.bin
              global_gx1.bathy.nc
+             cice62_gx1_wghtmask.nc
           gx3/
              grid_gx3.bin
              kmt_gx3.bin
@@ -205,7 +208,7 @@ NCAR_bulk forcing files are are available for one year (1997). Fields available 
 
 ## _**gx1 datasets:**_
 ### _**Grid and Initial Condition files:**_
-The gx1 grid is nominal one-degree resolution. Grid and kmt file are provided in the grid tar file. Initial conditions are also available.
+The gx1 grid is nominal one-degree resolution. Grid, kmt, and mask weight files are provided in the grid tar file. Initial conditions are also available.
 ### _**JRA55 forcing:**_
 JRA55 forcing (Tsujino et. al 2018) files are 8x daily data (every 3hr) by year with the following fields: X-ward wind (wndewd; m/s), Y-ward wind (wndnwd; m/s), Specific Humidity (spchmd; kg/kg), Air Temperature (airtmp; K), Total Precipitation (ttlpcp; kg/(m2*s) ), Downward Surface Longwave (dlwsfc; W/m2), and Downward Surface Shortwave (glbrad; W/m2). As a result, there is no need for monthly files or cloud fraction when using the JRA55 forcing. Five years (2005-2009) of forcing data are available. **If you publish a paper using the JRA55 dataset *please* be sure to cite this paper.** 
 
