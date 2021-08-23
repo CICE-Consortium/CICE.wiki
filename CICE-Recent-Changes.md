@@ -15,10 +15,12 @@ By:  E. Hunke
 **Upgrades**
 * add iceruf to namelist [#600](https://github.com/CICE-Consortium/CICE/pull/600)
 * update drivers [#593](https://github.com/CICE-Consortium/CICE/pull/593) [#598](https://github.com/CICE-Consortium/CICE/pull/598) [#605](https://github.com/CICE-Consortium/CICE/pull/605) [#607](https://github.com/CICE-Consortium/CICE/pull/607) [#611](https://github.com/CICE-Consortium/CICE/pull/611)
-* improve unit testing [#606](https://github.com/CICE-Consortium/CICE/pull/606), [#617](https://github.com/CICE-Consortium/CICE/pull/617)
+* improve unit testing [#606](https://github.com/CICE-Consortium/CICE/pull/606),  [#610](https://github.com/CICE-Consortium/CICE/pull/610), [#617](https://github.com/CICE-Consortium/CICE/pull/617)
 * improve code coverage testing scripts [#604](https://github.com/CICE-Consortium/CICE/pull/604)
+* update testing scripts [#610](https://github.com/CICE-Consortium/CICE/pull/610)
 * improve debugging capabilities [#602](https://github.com/CICE-Consortium/CICE/pull/602)
 * update HYCOM forcing for new calendar [#597](https://github.com/CICE-Consortium/CICE/pull/597)
+* update calendar features, deprecate restart namelist [#610](https://github.com/CICE-Consortium/CICE/pull/610)
 * update documentation [#616](https://github.com/CICE-Consortium/CICE/pull/616)
 * machine ports [#596](https://github.com/CICE-Consortium/CICE/pull/596) [#617](https://github.com/CICE-Consortium/CICE/pull/617) [#620](https://github.com/CICE-Consortium/CICE/pull/620)
 
