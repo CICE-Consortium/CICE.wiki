@@ -22,7 +22,7 @@ By:  E. Hunke
 * update HYCOM forcing for new calendar [#597](https://github.com/CICE-Consortium/CICE/pull/597)
 * update calendar features, deprecate restart namelist [#610](https://github.com/CICE-Consortium/CICE/pull/610)
 * update documentation [#616](https://github.com/CICE-Consortium/CICE/pull/616)
-* machine ports [#596](https://github.com/CICE-Consortium/CICE/pull/596) [#617](https://github.com/CICE-Consortium/CICE/pull/617) [#620](https://github.com/CICE-Consortium/CICE/pull/620)
+* machine ports [#596](https://github.com/CICE-Consortium/CICE/pull/596), [#617](https://github.com/CICE-Consortium/CICE/pull/617), [#620](https://github.com/CICE-Consortium/CICE/pull/620)
 
 **Bug fixes**
 * 1x1 and 2x2 blocksize error [#618](https://github.com/CICE-Consortium/CICE/pull/618)
