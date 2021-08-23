@@ -2,9 +2,9 @@
  
 ## 
 
-Date of last update:  10 August 2021
+Date of last update:  23 August 2021
 
-By:  E. Hunke
+By:  T. Craig
 
 [Last numbered release](https://github.com/CICE-Consortium/CICE/releases): CICE 6.2.0 (April 7, 2021)
 
