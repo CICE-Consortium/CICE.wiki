@@ -14,6 +14,8 @@ By:  T. Craig
 
 **Enhancements**
 
+- Update history implementation allocation checks (https://github.com/CICE-Consortium/CICE/pull/631)
+
 **Documentation**
 
 ## 
