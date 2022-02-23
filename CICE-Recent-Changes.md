@@ -23,7 +23,7 @@ By:  T. Craig
 * Update PIO fill value on restart [#675](https://github.com/CICE-Consortium/CICE/pull/675)
 * Update namelist reading to allow namelist groups to be read in any order [#671](https://github.com/CICE-Consortium/CICE/pull/671), [#677](https://github.com/CICE-Consortium/CICE/pull/677)
 * Update Makefile to improve dependency logic [#667](https://github.com/CICE-Consortium/CICE/pull/667)
-* Update Icepack [#658](https://github.com/CICE-Consortium/CICE/pull/658)
+* Update Icepack [#658](https://github.com/CICE-Consortium/CICE/pull/658) **Note: changes results when formdrag is applied and fbot_xfer_type) == 'Cdn_ocn'**
 * Update testing scripts [#644](https://github.com/CICE-Consortium/CICE/pull/644), [#658](https://github.com/CICE-Consortium/CICE/pull/658), [#665](https://github.com/CICE-Consortium/CICE/pull/665), [#664](https://github.com/CICE-Consortium/CICE/pull/664), [#678](https://github.com/CICE-Consortium/CICE/pull/678)
 * Update NUOPC/CMEPS coupling interface to add new snow features and more [#668](https://github.com/CICE-Consortium/CICE/pull/668), [#670](https://github.com/CICE-Consortium/CICE/pull/670)
 * Update DMI coupling interface to add new snow features [#641](https://github.com/CICE-Consortium/CICE/pull/641)
