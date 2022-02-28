@@ -2,7 +2,7 @@
  
 ## 
 
-Date of last update:  23 Feb 2022
+Date of last update:  28 Feb 2022
 
 By:  T. Craig
 
@@ -20,7 +20,7 @@ By:  T. Craig
 * Refactor EVP and VP, express rheology term as a function of viscous coefficients, update documentation [#639](https://github.com/CICE-Consortium/CICE/pull/639), [#647](https://github.com/CICE-Consortium/CICE/pull/647).  **Note: This changes answers at roundoff level**.
 * Update calls to seabed stress to improve efficiency [#673](https://github.com/CICE-Consortium/CICE/pull/673)
 * Deprecate gx1 CORE forcing option [#643](https://github.com/CICE-Consortium/CICE/pull/643)
-* Update OpenMP implementation to debug and improve performance. [#680](https://github.com/CICE-Consortium/CICE/pull/680).  **Note: May require setting "setenv OMP_STACKSIZE 64M" or similar in machine env file**
+* Update OpenMP implementation to debug and improve performance. [#680](https://github.com/CICE-Consortium/CICE/pull/680), [#693](https://github.com/CICE-Consortium/CICE/pull/693).  **Note: May require setting "setenv OMP_STACKSIZE 64M" or similar in machine env file**
 * Update PIO fill value on restart [#675](https://github.com/CICE-Consortium/CICE/pull/675)
 * Update namelist reading to allow namelist groups to be read in any order [#671](https://github.com/CICE-Consortium/CICE/pull/671), [#677](https://github.com/CICE-Consortium/CICE/pull/677)
 * Update Makefile to improve dependency logic [#667](https://github.com/CICE-Consortium/CICE/pull/667)
