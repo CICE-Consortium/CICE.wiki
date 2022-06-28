@@ -17,6 +17,5 @@ Deprecated functionality | Namelist removal date | Complete removal date | [Name
 | CESM melt ponds | 1 Sept 2020 | 1 Mar 2021 | tr_pond_cesm | true | [Doc](https://cice-consortium-cice.readthedocs.io/en/master/science_guide/sg_tracers.html#tracers) | based on simple, empirical relationships (from SHEBA); other options have more physically based parameterizations |
 | NCAR bulk forcing | 1 Sept 2020 | 1 Mar 2021 | atm_data_type | ncar | [Doc](https://cice-consortium-cice.readthedocs.io/en/cice6.1.1/user_guide/ug_running.html?highlight=forcing#forcing-data) | updating Consortium tests to JRA-55 |
 | COREII forcing | 1 Sept 2020 | 1 Mar 2021 | atm_data_type | LYq | [Doc](https://cice-consortium-cice.readthedocs.io/en/cice6.1.1/user_guide/ug_running.html?highlight=forcing#forcing-data) | updating Consortium tests to JRA-55 |
-| restart namelist | 1 July 2021 | 3 Sep 2021 | restart | anything | [Doc](https://cice-consortium-cice.readthedocs.io/en/cice6.2.0/user_guide/ug_case_settings.html#setup-nml) | restart is being set internally depending on runtype and ice_ic
- - deprecated in [#610](https://github.com/CICE-Consortium/CICE/pull/610) |
+| restart namelist | 1 July 2021 | 3 Sep 2021 | restart | anything | [Doc](https://cice-consortium-cice.readthedocs.io/en/cice6.2.0/user_guide/ug_case_settings.html#setup-nml) | restart is being set internally depending on runtype and ice_ic <br> - deprecated in [#610](https://github.com/CICE-Consortium/CICE/pull/610) |
 
