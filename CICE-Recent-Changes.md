@@ -2,7 +2,7 @@
 
 ##
 
-Date of last update:  5 Aug 2022
+Date of last update:  9 Oct 2022
 
 By:  T. Craig
 
@@ -11,3 +11,37 @@ By:  T. Craig
 
 ## 
 
+**Major Changes**
+
+
+**Bug fixes**
+
+* Update Icepack, with specific updates for dEdd.  Fix several bugs including missing g/w0/tau calculation after "aerosol in snow", computation of modal aerosol taer/waer/gaer which was not multiplying my nilyr and nslyr properly . Update aerosol tables to double precision in CICE.  **THIS CHANGES ANSWERS for tr_aero and modal aerosols** [#760](https://github.com/CICE-Consortium/CICE/pull/760)
+
+**Enhancements**
+
+* Update grid averaging for tmass, aice, uvelT, and vvelT to improve results.  **THIS CHANGES ANSWERS** but preserves climate [#762](https://github.com/CICE-Consortium/CICE/pull/762)
+* Move evp deformation calculation outside of subcycling loop for B grid, deformation now computed at end of subcyling loop, one subcycle later **THIS CHANGES ANSWERS** but preserves climate [#755](https://github.com/CICE-Consortium/CICE/pull/755)
+* Refactor evp subcycling loop, move grid_ice check outside subcycling loop [#756](https://github.com/CICE-Consortium/CICE/pull/756)
+* Add variable spacing rectangular grid box configurations [#746](https://github.com/CICE-Consortium/CICE/pull/746)
+* Update gridbox_verts call to ensure arrays are always initialized [#749](https://github.com/CICE-Consortium/CICE/pull/749)
+* Update debug_blocks output [#750](https://github.com/CICE-Consortium/CICE/pull/750)
+* Add ability to set memory requirements for machine batch submissions settings [#750](https://github.com/CICE-Consortium/CICE/pull/750)
+* Refactor computation of machine pe/task/thread values to new file, setup_mach_params.csh [#750](https://github.com/CICE-Consortium/CICE/pull/750)
+* Update subroutine diagnostic_abort to print output for a failing point [#750](https://github.com/CICE-Consortium/CICE/pull/750)
+* Update MacOSX conda implementation [#750](https://github.com/CICE-Consortium/CICE/pull/750)
+* Updates for conformation with f2003 and f2008 [#750](https://github.com/CICE-Consortium/CICE/pull/750)
+* Remove trailing blanks in many files [#750](https://github.com/CICE-Consortium/CICE/pull/750)
+* Updated the qc testing [#750](https://github.com/CICE-Consortium/CICE/pull/750)
+* Update ECCC machine files [#751](https://github.com/CICE-Consortium/CICE/pull/751)
+* Initialize ice_calendar nstreams variable to improve robustness [#752](https://github.com/CICE-Consortium/CICE/pull/752)
+* Initialize l_readCenter for all grid types to improve robustness [#758](https://github.com/CICE-Consortium/CICE/pull/758)
+* Add modal aerosol tests [#760](https://github.com/CICE-Consortium/CICE/pull/760)
+* Remove history grids not used [#762](https://github.com/CICE-Consortium/CICE/pull/762)
+
+
+
+**Documentation**
+
+* Update Pull Request Template [#754](https://github.com/CICE-Consortium/CICE/pull/754)
+* Update Quick Start documentation [#765](https://github.com/CICE-Consortium/CICE/pull/765)
