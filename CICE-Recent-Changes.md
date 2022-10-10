@@ -16,7 +16,7 @@ By:  T. Craig
 
 **Bug fixes**
 
-* Update Icepack, with specific updates for dEdd.  Fix several bugs including missing g/w0/tau calculation after "aerosol in snow", computation of modal aerosol taer/waer/gaer which was not multiplying by nilyr and nslyr properly . Update aerosol tables to double precision in CICE.  **THIS CHANGES ANSWERS for tr_aero and modal aerosols** [#760](https://github.com/CICE-Consortium/CICE/pull/760)
+* Update Icepack, with specific updates for dEdd.  Fix several bugs including missing g/w0/tau calculation after "aerosol in snow" and computation of modal aerosol taer/waer/gaer which was not multiplying by nilyr and nslyr properly. Refactor computation of g/w0/tau, get rid of use of puny.  Change some constants in dEdd to double precision.  Update aerosol tables to double precision in CICE.  **THIS CHANGES ANSWERS for tr_aero and modal aerosols and could change answers for other configurations** [#760](https://github.com/CICE-Consortium/CICE/pull/760)
 
 **Enhancements**
 
@@ -38,7 +38,6 @@ By:  T. Craig
 * Initialize l_readCenter for all grid types to improve robustness [#758](https://github.com/CICE-Consortium/CICE/pull/758)
 * Add modal aerosol tests [#760](https://github.com/CICE-Consortium/CICE/pull/760)
 * Remove history grids not used [#762](https://github.com/CICE-Consortium/CICE/pull/762)
-
 
 
 **Documentation**
