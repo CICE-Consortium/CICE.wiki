@@ -16,7 +16,7 @@ By:  T. Craig
 
 **Bug fixes**
 
-* Update Icepack, with specific updates for dEdd.  Fix several bugs including missing g/w0/tau calculation after "aerosol in snow", computation of modal aerosol taer/waer/gaer which was not multiplying my nilyr and nslyr properly . Update aerosol tables to double precision in CICE.  **THIS CHANGES ANSWERS for tr_aero and modal aerosols** [#760](https://github.com/CICE-Consortium/CICE/pull/760)
+* Update Icepack, with specific updates for dEdd.  Fix several bugs including missing g/w0/tau calculation after "aerosol in snow", computation of modal aerosol taer/waer/gaer which was not multiplying by nilyr and nslyr properly . Update aerosol tables to double precision in CICE.  **THIS CHANGES ANSWERS for tr_aero and modal aerosols** [#760](https://github.com/CICE-Consortium/CICE/pull/760)
 
 **Enhancements**
 
