@@ -21,4 +21,5 @@ Deprecated functionality | Namelist removal date | Complete removal date | [Name
 | **Plans** |  |  |  |  |  |  |
 | CESM melt ponds | 15 July 2022 | 1 Sept 2022 | tr_pond_cesm | true | [Doc](https://cice-consortium-cice.readthedocs.io/en/master/science_guide/sg_tracers.html#tracers) | based on simple, empirical relationships (from SHEBA); other options have more physically based parameterizations |
 | 0-layer thermodynamics | 15 July 2022 | 1 Sept 2022 | ktherm | 0 | [Doc](https://cice-consortium-icepack.readthedocs.io/en/main/science_guide/sg_thermo.html?highlight=0-layer#zero-layer-thermodynamics-ktherm-0) | based on simple, empirical relationships (from SHEBA); other options have more physically based parameterizations |
+| zsalinity | 1 Dec 2022 | 1 Jan 2022 | solve_zsal | true | [Doc](https://cice-consortium-icepack.readthedocs.io/en/main/science_guide/sg_bgc.html#vertical-bgc-zbgc) | prognostic salinity scheme for use with BL99 and BGC; use mushy thermo instead |
 
