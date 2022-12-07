@@ -11,6 +11,10 @@ By:  T. Craig
 
 ## 
 
+**Important NOTE**
+
+* The cicecore/cicedynB directory was renamed to cicecore/cicedyn.  A symlink was added to continue to support use of CICE in applications where the source code paths (including cicecore/cicedynB) are hardwired for compilation or other reasons.  This symlink will be removed in the near-future.  Applications are encouraged to update their scripts and start using cicedyn instead.
+
 **Major Changes**
 
 
@@ -19,17 +23,17 @@ By:  T. Craig
 * Update Icepack, with specific updates for dEdd.  Fix several bugs including missing g/w0/tau calculation after "aerosol in snow" and computation of modal aerosol taer/waer/gaer which was not multiplying by nilyr and nslyr properly. Refactor computation of g/w0/tau, get rid of use of puny.  Change some constants in dEdd to double precision.  Update aerosol tables to double precision in CICE.  **THIS CHANGES ANSWERS for tr_aero and modal aerosols and could change answers for other configurations** [#760](https://github.com/CICE-Consortium/CICE/pull/760)
 * Update Icepack with snwgrain fixes.  **THIS CHANGES ANSWERS for snow grain cases** [#797](https://github.com/CICE-Consortium/CICE/pull/797)
 * Broadcast namelist variable default_season at initialization to all MPI tasks.  **THIS CHANGES ANSWERS for cases where default_season was not set to winter** [#766](https://github.com/CICE-Consortium/CICE/pull/766)
-* Update computation of cdn_ocn in dynamics to use value appropriate to U, E, or N cell location **THIS CHANGES ANSWERS** but preserves climate [#771](https://github.com/CICE-Consortium/CICE/pull/771)
+* Update computation of cdn_ocn in dynamics to use value appropriate to U, E, or N cell location **THIS CHANGES ANSWERS but preserves climate** [#771](https://github.com/CICE-Consortium/CICE/pull/771)
 
 
 **Enhancements**
 
-* Update grid averaging for tmass, aice, uvelT, and vvelT to improve results.  **THIS CHANGES ANSWERS** but preserves climate [#762](https://github.com/CICE-Consortium/CICE/pull/762)
-* Move evp deformation calculation outside of subcycling loop for B grid, deformation now computed at end of subcyling loop, one subcycle later **THIS CHANGES ANSWERS** but preserves climate [#755](https://github.com/CICE-Consortium/CICE/pull/755)
+* Update grid averaging for tmass, aice, uvelT, and vvelT to improve results.  **THIS CHANGES ANSWERS but preserves climate** [#762](https://github.com/CICE-Consortium/CICE/pull/762)
+* Move evp deformation calculation outside of subcycling loop for B grid, deformation now computed at end of subcyling loop, one subcycle later **THIS CHANGES ANSWERS but preserves climate** [#755](https://github.com/CICE-Consortium/CICE/pull/755)
 * Refactor strocnxT and strocnyT implementation [#764](https://github.com/CICE-Consortium/CICE/pull/764)
 * Refactor evp subcycling loop, move grid_ice check outside subcycling loop [#756](https://github.com/CICE-Consortium/CICE/pull/756)
 * Update dynamics initialization and other dynamics memory allocation [#778](https://github.com/CICE-Consortium/CICE/pull/778)
-* Update VP implementation to give bit-for-bit reproducibility with different decompositions.  VP now supports use of user selected global sum algorithm.  Several other minor fixes in VP to improve robustness.  **THIS CHANGES ANSWERS** but preserves climate [#774](https://github.com/CICE-Consortium/CICE/pull/774)
+* Update VP implementation to give bit-for-bit reproducibility with different decompositions.  VP now supports use of user selected global sum algorithm.  Several other minor fixes in VP to improve robustness.  **THIS CHANGES ANSWERS for VP dynamics but preserves climate** [#774](https://github.com/CICE-Consortium/CICE/pull/774)
 * Add saltflux options constant and prognostic [#799](https://github.com/CICE-Consortium/CICE/pull/799)
 * Add time-varying wave forcing, add warning for FSD without waves, make FSD tendencies per second [#775](https://github.com/CICE-Consortium/CICE/pull/775)
 * Refactor ice[T,U,N,E]mask variables, add ice_HaloUpdate2DL1 [#773](https://github.com/CICE-Consortium/CICE/pull/773)
