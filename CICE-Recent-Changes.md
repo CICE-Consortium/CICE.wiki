@@ -11,8 +11,9 @@ By:  T. Craig
 
 ## 
 
-**Important NOTE**
+**Important NOTES**
 
+* The C-grid implementation is available.  However validation is ongoing.  Some noise is generated in the solution when incremental remapping advection is used with the C-grid.  One solution seems to be to use the upwind advection scheme instead which is more diffusive.  The Consortium would appreciate any feedback from the community as users test the C-grid in their applications both with respect to results and possible improvements.
 * The cicecore/cicedynB directory was renamed to cicecore/cicedyn.  A symlink was added to continue to support use of CICE in applications where the source code paths (including cicecore/cicedynB) are hardwired for compilation or other reasons.  This symlink will be removed in the near-future.  Applications are encouraged to update their scripts and start using cicedyn instead.
 
 **Major Changes**
