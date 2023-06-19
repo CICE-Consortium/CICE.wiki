@@ -18,10 +18,10 @@ By:  T. Craig
 
 
 **Bug fixes**
-* Fix rare instability in probabilistic seabed stress, [#810](https://github.com/CICE-Consortium/CICE/pull/810)
+* Fix rare instability in probabilistic seabed stress, should not change answers. [#810](https://github.com/CICE-Consortium/CICE/pull/810)
 * Add haloUpdate unit test and fix some errors in the haloUpdate code, **changes answers in serial (no MPI) tripole cases** [#820](https://github.com/CICE-Consortium/CICE/pull/820)
-* Update VP solver to improve performance and fix bug in workspace_y calculation [#824](https://github.com/CICE-Consortium/CICE/pull/824)
-* Fix bug in tripoleT global sum calculation [#824](https://github.com/CICE-Consortium/CICE/pull/824)
+* Update VP solver to improve performance and fix bug in workspace_y calculation, **changes answers in VP solver** [#824](https://github.com/CICE-Consortium/CICE/pull/824)
+* Fix bug in tripoleT global sum calculation, **changes answers in tripoleT configurations** [#824](https://github.com/CICE-Consortium/CICE/pull/824)
 
 **Enhancements**
 * Add time_period_freq attribute to history file variables [#816](https://github.com/CICE-Consortium/CICE/pull/816)
