@@ -195,7 +195,7 @@ The original JRA55 forcing [Kobayashi et al. 2015](https://doi.org/10.2151/jmsj.
 
 _S. Kobayashi, Y. Ota, Y. Harada, A. Ebita, M. Moriya, H. Onoda, K. Onogi, H. Kamahori, C. Kobayashi, H. Endo, K. Miyaoka, K. Takahashi
 The JRA-55 reanalysis: general specifications and basic characteristics
-J. Meteor. Soc. Jpn, 93 (2015), pp. 5-48, 10.2151/jmsj.2015-001.
+J. Meteor. Soc. Jpn, 93 (2015), pp. 5-48, 10.2151/jmsj.2015-001._
 
 _Tsujino, H., S. Urakawa, H. Nakano, R.J. Small, W.M. Kim, S.G. Yeager, et al. (2018). JRA‐55 based surface dataset for driving ocean–sea‐ice models (JRA55‐do). Ocean Modelling. https://doi.org/10.1016/j.ocemod.2018.07.002_ 
 
