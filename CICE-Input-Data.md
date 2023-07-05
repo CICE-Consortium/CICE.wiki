@@ -17,7 +17,11 @@ File name | size | DOI and download link | compatible code versions | date added
 | CICE gx3 NCAR_bulk forcing files | 428 Mb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.3728362.svg)](https://doi.org/10.5281/zenodo.3728362) | All | | [more info](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#ncar_bulk-forcing) |
 |**gx1 Datasets**| | | | |
 | CICE gx1 grid and initial condition files | 231 Mb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.5208241.svg)](https://doi.org/10.5281/zenodo.5208241) | CICE6.2+ | +08/2021 | [more info](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#grid-and-initial-condition-files-1) |
-| CICE gx1 JRA55 forcing files | 38 Gb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.3731014.svg)](https://doi.org/10.5281/zenodo.3731014) | CICE6.1.1+ | +3/2020 | [more info](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#jra55-forcing-1) |
+| CICE gx1 JRA55 forcing files | 38 Gb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.3731014.svg)](https://doi.org/10.5281/zenodo.3731014) | CICE6.1.1+ | +3/2020 | [more info](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#jra55-forcing-1) |S. Kobayashi, Y. Ota, Y. Harada, A. Ebita, M. Moriya, H. Onoda, K. Onogi, H. Kamahori, C. Kobayashi, H. Endo, K. Miyaoka, K. Takahashi
+The JRA-55 reanalysis: general specifications and basic characteristics
+J. Meteor. Soc. Jpn, 93 (2015), pp. 5-48, 10.2151/jmsj.2015-001S. Kobayashi, Y. Ota, Y. Harada, A. Ebita, M. Moriya, H. Onoda, K. Onogi, H. Kamahori, C. Kobayashi, H. Endo, K. Miyaoka, K. Takahashi
+The JRA-55 reanalysis: general specifications and basic characteristics
+J. Meteor. Soc. Jpn, 93 (2015), pp. 5-48, 10.2151/jmsj.2015-001
 | CICE gx1 JRA55 forcing files by year | 38 Gb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.4601646.svg)](https://doi.org/10.5281/zenodo.4601646) | CICE6.1.1+ | +3/2020 | [more info](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#jra55-forcing-1) |
 | CICE gx1 WOA forcing files | 17 Mb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.3728600.svg)](https://doi.org/10.5281/zenodo.3728600) | All | | [more info](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#woa-forcing) |
 | CICE gx1 COREII forcing files | 18 Gb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.3731012.svg)](https://doi.org/10.5281/zenodo.3731012) | -CICE6.3.0 | -10/2021 | [more info](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#core-ii-forcing) |
@@ -195,7 +199,7 @@ The original JRA55 forcing [Kobayashi et al. 2015](https://doi.org/10.2151/jmsj.
 
 _S. Kobayashi, Y. Ota, Y. Harada, A. Ebita, M. Moriya, H. Onoda, K. Onogi, H. Kamahori, C. Kobayashi, H. Endo, K. Miyaoka, K. Takahashi
 The JRA-55 reanalysis: general specifications and basic characteristics
-J. Meteor. Soc. Jpn, 93 (2015), pp. 5-48, 10.2151/jmsj.2015-001._
+J. Meteor. Soc. Jpn, 93 (2015), pp. 5-48, https://doi.org/10.2151/jmsj.2015-001._
 
 _Tsujino, H., S. Urakawa, H. Nakano, R.J. Small, W.M. Kim, S.G. Yeager, et al. (2018). JRA‐55 based surface dataset for driving ocean–sea‐ice models (JRA55‐do). Ocean Modelling. https://doi.org/10.1016/j.ocemod.2018.07.002_ 
 
