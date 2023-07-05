@@ -25,10 +25,9 @@ File name | size | DOI and download link | compatible code versions | date added
 | CESM slab ocean forcing | 24 MB | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.4660188.svg)](https://doi.org/10.5281/zenodo.4660188) | CICE6.1+ | +04/2021 | [more info](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#cesm-slab-ocean-model-forcing) |
 |**tx1 Datasets**| | | | |
 | CICE tx1 grid and initial condition files | 871 Kb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.4670721.svg)](https://doi.org/10.5281/zenodo.4670721) | CICE6.0.2+ | +5/2020 | [more info](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#grid-files) |
-| CICE tx1 JRA55 forcing files | 18 Gb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.3822650.svg)](https://doi.org/10.5281/zenodo.3822650) | CICE6.1.1+ | +5/2020 | [more info](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#jra55-forcing-2) |S. Kobayashi, Y. Ota, Y. Harada, A. Ebita, M. Moriya, H. Onoda, K. Onogi, H. Kamahori, C. Kobayashi, H. Endo, K. Miyaoka, K. Takahashi
-The JRA-55 reanalysis: general specifications and basic characteristics
-J. Meteor. Soc. Jpn, 93 (2015), pp. 5-48, 10.2151/jmsj.2015-001
+| CICE tx1 JRA55 forcing files | 18 Gb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.3822650.svg)](https://doi.org/10.5281/zenodo.3822650) | CICE6.1.1+ | +5/2020 | [more info](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#jra55-forcing-2) |
 | CICE tx1 JRA55 forcing files by year| 18 Gb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.4495069.svg)](https://doi.org/10.5281/zenodo.4495070) | CICE6.1.1+ | +5/2020 | [more info](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#jra55-forcing-2) |
+| CICE tx1 JRA55do forcing files by year | 28 Gb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.8118183.svg)](https://doi.org/10.5281/zenodo.8118183) | CICE6.4+ | +7/2023 | [more info](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#jra55-forcing-2) |
 |**Resolution Independent Datasets**| | | | |
 | CICE and Icepack SNICAR optical properties | 378 Kb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.5208209.svg)](https://doi.org/10.5281/zenodo.5208209) | CICE6.2+ | +1/2021 | [more info] |
 
