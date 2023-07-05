@@ -28,7 +28,9 @@ J. Meteor. Soc. Jpn, 93 (2015), pp. 5-48, 10.2151/jmsj.2015-001
 | CESM slab ocean forcing | 24 MB | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.4660188.svg)](https://doi.org/10.5281/zenodo.4660188) | CICE6.1+ | +04/2021 | [more info](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#cesm-slab-ocean-model-forcing) |
 |**tx1 Datasets**| | | | |
 | CICE tx1 grid and initial condition files | 871 Kb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.4670721.svg)](https://doi.org/10.5281/zenodo.4670721) | CICE6.0.2+ | +5/2020 | [more info](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#grid-files) |
-| CICE tx1 JRA55 forcing files | 18 Gb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.3822650.svg)](https://doi.org/10.5281/zenodo.3822650) | CICE6.1.1+ | +5/2020 | [more info](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#jra55-forcing-2) |
+| CICE tx1 JRA55 forcing files | 18 Gb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.3822650.svg)](https://doi.org/10.5281/zenodo.3822650) | CICE6.1.1+ | +5/2020 | [more info](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#jra55-forcing-2) |S. Kobayashi, Y. Ota, Y. Harada, A. Ebita, M. Moriya, H. Onoda, K. Onogi, H. Kamahori, C. Kobayashi, H. Endo, K. Miyaoka, K. Takahashi
+The JRA-55 reanalysis: general specifications and basic characteristics
+J. Meteor. Soc. Jpn, 93 (2015), pp. 5-48, 10.2151/jmsj.2015-001
 | CICE tx1 JRA55 forcing files by year| 18 Gb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.4495069.svg)](https://doi.org/10.5281/zenodo.4495070) | CICE6.1.1+ | +5/2020 | [more info](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#jra55-forcing-2) |
 |**Resolution Independent Datasets**| | | | |
 | CICE and Icepack SNICAR optical properties | 378 Kb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.5208209.svg)](https://doi.org/10.5281/zenodo.5208209) | CICE6.2+ | +1/2021 | [more info] |
@@ -197,9 +199,9 @@ The gx3 grid is nominal three-degree resolution. Grid and kmt file are provided 
 ### _**JRA55 forcing:**_
 The original JRA55 forcing [Kobayashi et al. 2015](https://doi.org/10.2151/jmsj.2015-001) is the operational product from the Japanese Meteorological Agency. The JRA55do forcing (Tsujino et. al 2018) is a corrected version specifically for coupled sea ice-ocean simulations. The JRA55 and JRA55do files are 8x daily data (every 3hr) by year with the following fields: X-ward wind (wndewd; m/s), Y-ward wind (wndnwd; m/s), Specific Humidity (spchmd; kg/kg), Air Temperature (airtmp; K), Total Precipitation (ttlpcp; kg/(m2*s) ), Downward Surface Longwave (dlwsfc; W/m2), and Downward Surface Shortwave (glbrad; W/m2). As a result, there is no need for monthly files or cloud fraction when using the JRA55 or JRA55do forcing. Five years (2005-2009) of forcing data are available. **If you publish a paper using the JRA55 or JRA55do dataset *please* be sure to cite the appropriate paper.** 
 
-_S. Kobayashi, Y. Ota, Y. Harada, A. Ebita, M. Moriya, H. Onoda, K. Onogi, H. Kamahori, C. Kobayashi, H. Endo, K. Miyaoka, K. Takahashi
+_Kobayashi, S., Y. Ota, Y. Harada, A. Ebita, M. Moriya, H. Onoda, K. Onogi, H. Kamahori, C. Kobayashi, H. Endo, K. Miyaoka, K. Takahashi
 The JRA-55 reanalysis: general specifications and basic characteristics
-J. Meteor. Soc. Jpn, 93 (2015), pp. 5-48, https://doi.org/10.2151/jmsj.2015-001._
+J. Meteor. Soc. Jpn, 93 (2015), pp. 5-48. https://doi.org/10.2151/jmsj.2015-001_
 
 _Tsujino, H., S. Urakawa, H. Nakano, R.J. Small, W.M. Kim, S.G. Yeager, et al. (2018). JRA‐55 based surface dataset for driving ocean–sea‐ice models (JRA55‐do). Ocean Modelling. https://doi.org/10.1016/j.ocemod.2018.07.002_ 
 
