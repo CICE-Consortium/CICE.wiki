@@ -11,7 +11,8 @@ File name | size | DOI and download link | compatible code versions | date added
 ----|:---:|:---:|:---:|:---:|:---:|
 |**gx3 Datasets**| | | | | |
 | CICE gx3 grid and initial condition files | 27 Mb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.4670594.svg)](https://doi.org/10.5281/zenodo.4670594) | CICE6.1.1+ | +03/2021 | [more info](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#grid-and-initial-condition-files) |
-| CICE gx3 JRA55 forcing files | 3.7 Gb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.3728364.svg)](https://doi.org/10.5281/zenodo.3728364) | CICE6.0.2+ | +10/2019 | [more info](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#jra55-forcing) |
+| CICE gx3 JRA55 forcing files | 3.7 Gb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.8117763.svg)](https://doi.org/10.5281/zenodo.8117763) | CICE6.4+ | +07/2023 | [more info](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#jra55-forcing) |
+| CICE gx3 JRA55do forcing files | 3.7 Gb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.3728364.svg)](https://doi.org/10.5281/zenodo.3728364) | CICE6.0.2+ | +10/2019 | [more info](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#jra55-forcing) |
 | CICE gx3 WW3 forcing files | 2.9 Mb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.3728360.svg)](https://doi.org/10.5281/zenodo.3728360) | CICE6.1.0+ | +12/2019 | [more info](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#ww3-forcing) |
 | CICE gx3 NCAR_bulk forcing files | 428 Mb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.3728362.svg)](https://doi.org/10.5281/zenodo.3728362) | All | | [more info](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#ncar_bulk-forcing) |
 |**gx1 Datasets**| | | | |
@@ -190,7 +191,11 @@ inputdata = '/glade/p/cesm/pcwg_dev/'
 ### _**Grid and Initial Condition files:**_
 The gx3 grid is nominal three-degree resolution. Grid and kmt file are provided in the grid tar file. Initial conditions are also available.
 ### _**JRA55 forcing:**_
-JRA55 forcing (Tsujino et. al 2018) files are 8x daily data (every 3hr) by year with the following fields: X-ward wind (wndewd; m/s), Y-ward wind (wndnwd; m/s), Specific Humidity (spchmd; kg/kg), Air Temperature (airtmp; K), Total Precipitation (ttlpcp; kg/(m2*s) ), Downward Surface Longwave (dlwsfc; W/m2), and Downward Surface Shortwave (glbrad; W/m2). As a result, there is no need for monthly files or cloud fraction when using the JRA55 forcing. Five years (2005-2009) of forcing data are available. **If you publish a paper using the JRA55 dataset *please* be sure to cite this paper.** 
+The original JRA55 forcing [Kobayashi et al. 2015](https://doi.org/10.2151/jmsj.2015-001) is the operational product from the Japanese Meteorological Agency. The JRA55do forcing (Tsujino et. al 2018) is a corrected version specifically for coupled sea ice-ocean simulations. The JRA55 and JRA55do files are 8x daily data (every 3hr) by year with the following fields: X-ward wind (wndewd; m/s), Y-ward wind (wndnwd; m/s), Specific Humidity (spchmd; kg/kg), Air Temperature (airtmp; K), Total Precipitation (ttlpcp; kg/(m2*s) ), Downward Surface Longwave (dlwsfc; W/m2), and Downward Surface Shortwave (glbrad; W/m2). As a result, there is no need for monthly files or cloud fraction when using the JRA55 or JRA55do forcing. Five years (2005-2009) of forcing data are available. **If you publish a paper using the JRA55 or JRA55do dataset *please* be sure to cite the appropriate paper.** 
+
+_S. Kobayashi, Y. Ota, Y. Harada, A. Ebita, M. Moriya, H. Onoda, K. Onogi, H. Kamahori, C. Kobayashi, H. Endo, K. Miyaoka, K. Takahashi
+The JRA-55 reanalysis: general specifications and basic characteristics
+J. Meteor. Soc. Jpn, 93 (2015), pp. 5-48, 10.2151/jmsj.2015-001.
 
 _Tsujino, H., S. Urakawa, H. Nakano, R.J. Small, W.M. Kim, S.G. Yeager, et al. (2018). JRA‐55 based surface dataset for driving ocean–sea‐ice models (JRA55‐do). Ocean Modelling. https://doi.org/10.1016/j.ocemod.2018.07.002_ 
 
