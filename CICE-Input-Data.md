@@ -105,6 +105,13 @@ inputdata = '/glade/p/cesm/pcwg_dev/'
                   JRA55_03hr_forcing_2007.nc
                   JRA55_03hr_forcing_2008.nc
                   JRA55_03hr_forcing_2009.nc
+            JRA55do/
+               8XDAILY/
+                  JRA55do_gx1_03hr_forcing_2005.nc
+                  JRA55do_gx1_03hr_forcing_2006.nc
+                  JRA55do_gx1_03hr_forcing_2007.nc
+                  JRA55do_gx1_03hr_forcing_2008.nc
+                  JRA55do_gx1_03hr_forcing_2009.nc
             WOA/
                MONTHLY/
                   nitrate_climatologyWOA_gx1v6f_20150107.nc
@@ -129,6 +136,13 @@ inputdata = '/glade/p/cesm/pcwg_dev/'
                   JRA55_gx3_03hr_forcing_2007.nc
                   JRA55_gx3_03hr_forcing_2008.nc
                   JRA55_gx3_03hr_forcing_2009.nc
+            JRA55do/
+               8XDAILY/
+                  JRA55do_gx3_03hr_forcing_2005.nc
+                  JRA55do_gx3_03hr_forcing_2006.nc
+                  JRA55do_gx3_03hr_forcing_2007.nc
+                  JRA55do_gx3_03hr_forcing_2008.nc
+                  JRA55do_gx3_03hr_forcing_2009.nc
           tx1/
             JRA55/
                8XDAILY/
@@ -137,6 +151,13 @@ inputdata = '/glade/p/cesm/pcwg_dev/'
                   JRA55_03hr_forcing_tx1_2007.nc
                   JRA55_03hr_forcing_tx1_2008.nc
                   JRA55_03hr_forcing_tx1_2009.nc
+            JRA55do/
+               8XDAILY/
+                  JRA55do_tx1_03hr_forcing_2005.nc
+                  JRA55do_tx1_03hr_forcing_2006.nc
+                  JRA55do_tx1_03hr_forcing_2007.nc
+                  JRA55do_tx1_03hr_forcing_2008.nc
+                  JRA55do_tx1_03hr_forcing_2009.nc
           snicar_drdt_bst_fit_60_c04262019.nc
           snicar_optics_5bnd_snow_and_aerosols.nc
       grid/
