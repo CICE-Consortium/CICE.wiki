@@ -49,5 +49,5 @@ By:  T. Craig
 **Documentation**
 * Update readthedocs to explicitly generate pdf documentation [#837](https://github.com/CICE-Consortium/CICE/pull/837)
 * Update links in rst documentation to point to github main instead of master [#841](https://github.com/CICE-Consortium/CICE/pull/841)
-* Update documentation [#817](https://github.com/CICE-Consortium/CICE/pull/817), [#822](https://github.com/CICE-Consortium/CICE/pull/822), [#850](https://github.com/CICE-Consortium/CICE/pull/850)
+* Update documentation [#817](https://github.com/CICE-Consortium/CICE/pull/817), [#822](https://github.com/CICE-Consortium/CICE/pull/822), [#827](https://github.com/CICE-Consortium/CICE/pull/827), [#833](https://github.com/CICE-Consortium/CICE/pull/833), [#839](https://github.com/CICE-Consortium/CICE/pull/839), [#841](https://github.com/CICE-Consortium/CICE/pull/841), [#843](https://github.com/CICE-Consortium/CICE/pull/843), [#846](https://github.com/CICE-Consortium/CICE/pull/846), [#850](https://github.com/CICE-Consortium/CICE/pull/850), [#851](https://github.com/CICE-Consortium/CICE/pull/851)
 
