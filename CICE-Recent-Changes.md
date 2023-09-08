@@ -41,12 +41,13 @@ By:  T. Craig
 * Update coupling layer, [#806](https://github.com/CICE-Consortium/CICE/pull/806), [#812](https://github.com/CICE-Consortium/CICE/pull/812), [#830](https://github.com/CICE-Consortium/CICE/pull/830), [#856](https://github.com/CICE-Consortium/CICE/pull/856), [#861](https://github.com/CICE-Consortium/CICE/pull/861)
 * Refactor setmask option to meshnc, [#806](https://github.com/CICE-Consortium/CICE/pull/806)
 * Update fsd calls to Icepack, add wlat argument [#813](https://github.com/CICE-Consortium/CICE/pull/813)
-* Update Icepack [#821](https://github.com/CICE-Consortium/CICE/pull/821), [#823](https://github.com/CICE-Consortium/CICE/pull/823), [#813](https://github.com/CICE-Consortium/CICE/pull/813), [#829](https://github.com/CICE-Consortium/CICE/pull/829), [#841](https://github.com/CICE-Consortium/CICE/pull/841), [#846](https://github.com/CICE-Consortium/CICE/pull/846), [#851](https://github.com/CICE-Consortium/CICE/pull/851), [#852](https://github.com/CICE-Consortium/CICE/pull/852), [#857](https://github.com/CICE-Consortium/CICE/pull/857)
+* Update Icepack [#821](https://github.com/CICE-Consortium/CICE/pull/821), [#823](https://github.com/CICE-Consortium/CICE/pull/823), [#813](https://github.com/CICE-Consortium/CICE/pull/813), [#829](https://github.com/CICE-Consortium/CICE/pull/829), [#841](https://github.com/CICE-Consortium/CICE/pull/841), [#846](https://github.com/CICE-Consortium/CICE/pull/846), [#851](https://github.com/CICE-Consortium/CICE/pull/851), [#852](https://github.com/CICE-Consortium/CICE/pull/852), [#857](https://github.com/CICE-Consortium/CICE/pull/857), [#864](https://github.com/CICE-Consortium/CICE/pull/864)
 * Update port for Cheyenne, Derecho, Chicoma [#852](https://github.com/CICE-Consortium/CICE/pull/852), [#863](https://github.com/CICE-Consortium/CICE/pull/863)
 * Update Github Actions conda_macos test script to work around broken mpi compiler wrappers [#853](https://github.com/CICE-Consortium/CICE/pull/853)
 
 
 **Documentation**
+* Update version, License, Copyright date [#864](https://github.com/CICE-Consortium/CICE/pull/864)
 * Update readthedocs to explicitly generate pdf documentation [#837](https://github.com/CICE-Consortium/CICE/pull/837)
 * Update links in rst documentation to point to github main instead of master [#841](https://github.com/CICE-Consortium/CICE/pull/841)
 * Update documentation [#817](https://github.com/CICE-Consortium/CICE/pull/817), [#822](https://github.com/CICE-Consortium/CICE/pull/822), [#827](https://github.com/CICE-Consortium/CICE/pull/827), [#833](https://github.com/CICE-Consortium/CICE/pull/833), [#839](https://github.com/CICE-Consortium/CICE/pull/839), [#841](https://github.com/CICE-Consortium/CICE/pull/841), [#843](https://github.com/CICE-Consortium/CICE/pull/843), [#846](https://github.com/CICE-Consortium/CICE/pull/846), [#850](https://github.com/CICE-Consortium/CICE/pull/850), [#851](https://github.com/CICE-Consortium/CICE/pull/851)
