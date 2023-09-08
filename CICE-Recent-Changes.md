@@ -40,7 +40,7 @@ By:  T. Craig
 * Add method to check namelist inputs more robustly, [#801](https://github.com/CICE-Consortium/CICE/pull/801)
 * Update coupling layer, [#806](https://github.com/CICE-Consortium/CICE/pull/806), [#812](https://github.com/CICE-Consortium/CICE/pull/812), [#830](https://github.com/CICE-Consortium/CICE/pull/830), [#856](https://github.com/CICE-Consortium/CICE/pull/856), [#861](https://github.com/CICE-Consortium/CICE/pull/861)
 * Refactor setmask option to meshnc, [#806](https://github.com/CICE-Consortium/CICE/pull/806)
-* Update fsd calls to Icepack, add wlat argument [#813](https://github.com/CICE-Consortium/CICE/pull/813)
+* Update FSD calls to Icepack, add wlat argument [#813](https://github.com/CICE-Consortium/CICE/pull/813)
 * Update Icepack [#821](https://github.com/CICE-Consortium/CICE/pull/821), [#823](https://github.com/CICE-Consortium/CICE/pull/823), [#813](https://github.com/CICE-Consortium/CICE/pull/813), [#829](https://github.com/CICE-Consortium/CICE/pull/829), [#841](https://github.com/CICE-Consortium/CICE/pull/841), [#846](https://github.com/CICE-Consortium/CICE/pull/846), [#851](https://github.com/CICE-Consortium/CICE/pull/851), [#852](https://github.com/CICE-Consortium/CICE/pull/852), [#857](https://github.com/CICE-Consortium/CICE/pull/857), [#864](https://github.com/CICE-Consortium/CICE/pull/864)
 * Update port for Cheyenne, Derecho, Chicoma [#852](https://github.com/CICE-Consortium/CICE/pull/852), [#863](https://github.com/CICE-Consortium/CICE/pull/863)
 * Update Github Actions conda_macos test script to work around broken mpi compiler wrappers [#853](https://github.com/CICE-Consortium/CICE/pull/853)
