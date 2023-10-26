@@ -27,7 +27,7 @@ File name | size | DOI and download link | compatible code versions | date added
 | CICE tx1 grid and initial condition files | 871 Kb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.4670721.svg)](https://doi.org/10.5281/zenodo.4670721) | CICE6.0.2+ | +5/2020 | [more info](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#grid-files) |
 | CICE tx1 JRA55do<br>forcing files<br>split by year | 28 Gb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.8118183.svg)](https://doi.org/10.5281/zenodo.8118183) | CICE6.4.2+ | +7/2023 | [more info](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#jra55-forcing-2) |
 | CICE tx1 JRA55<br>forcing files<br>split by year| 18 Gb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.4495069.svg)](https://doi.org/10.5281/zenodo.4495070) | CICE6.1.1+ | +5/2020 | [more info](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#jra55-forcing-2) |
-| CICE tx1 JRA55<br>forcing files<br>multi-year tar file | 18 Gb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.3822650.svg)](https://doi.org/10.5281/zenodo.3822650) | CICE6.1.1+ | +5/2020 | [more info](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#jra55-forcing-2) |
+| CICE tx1 JRA55<br>forcing files<br>multi-year tar file | 28 Gb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.10044769.svg)](https://doi.org/10.5281/zenodo.10044769) | CICE6.4.2+ | +9/2023 | [more info](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#jra55-forcing-2) |
 |**Resolution Independent Datasets**| | | | |
 | CICE and Icepack SNICAR optical properties | 378 Kb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.5208209.svg)](https://doi.org/10.5281/zenodo.5208209) | CICE6.2+ | +1/2021 | [more info] |
 
