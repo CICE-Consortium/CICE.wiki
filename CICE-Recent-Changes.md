@@ -2,7 +2,7 @@
 
 ##
 
-Date of last update:  26 Oct 2023
+Date of last update:  27 Oct 2023
 
 By:  T. Craig
 
@@ -18,7 +18,7 @@ By:  T. Craig
 
 - Update areafact calculation remapping advection and set l_fixed_area to true for C grid solutions (**This changes answers slightly with remap advection and improves the C-grid solutions**) [#849](https://github.com/CICE-Consortium/CICE/pull/849)
 - Update Icepack to version with E3SM initial integration modification.  Update CICE to be compatible.  (**This changes temperature values on restart files where ice does not exist but is bit-for-bit otherwise**) [#879](https://github.com/CICE-Consortium/CICE/pull/879)
-  - Update snicar shortwave/aerosol optics implementation
+  - Update snicar shortwave/aerosol optics implementation, add snicar tests
   - Add Tf argument to several Icepack subroutine interfaces
   - Cleanup/remove several static Icepack subroutine arguments
   - Update snow physics control
@@ -29,6 +29,7 @@ By:  T. Craig
 
 - Update the JRA55 tx1 atm forcing dataset [#876](https://github.com/CICE-Consortium/CICE/pull/876)
 - Fix the mesh check method in the nuopc/cmeps coupling layer [#873](https://github.com/CICE-Consortium/CICE/pull/873)
+- Fix bug in lateral melt in Icepack (**This changes all results**) [#902](https://github.com/CICE-Consortium/CICE/pull/902)
 
 **Enhancements**
 
@@ -42,7 +43,7 @@ By:  T. Craig
 - Remove the cicedynB link, provided temporarily for backwards compatibility when the directory was renamed to cicedyn.  [#887](https://github.com/CICE-Consortium/CICE/pull/887)
 - Update input data path on Derecho [#890](https://github.com/CICE-Consortium/CICE/pull/890)
 
-
 **Documentation**
 
+- Update version [#901](https://github.com/CICE-Consortium/CICE/pull/901)
 - Update documentation [#849](https://github.com/CICE-Consortium/CICE/pull/849), [#879](https://github.com/CICE-Consortium/CICE/pull/879), [#888](https://github.com/CICE-Consortium/CICE/pull/888), [#898](https://github.com/CICE-Consortium/CICE/pull/898)
