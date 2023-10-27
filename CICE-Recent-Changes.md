@@ -13,6 +13,8 @@ By:  T. Craig
 
 **Important NOTES**
 
+- This release improves the robustness of the C-grid solver and can be considered the first fully supported release of the C-grid feature.
+- Icepack was updated with non backward compatible interface changes.  More details can be seen in the Icepack1.4.0 release notes.
 
 **Major Changes**
 
