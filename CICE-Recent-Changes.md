@@ -28,9 +28,9 @@ By:  T. Craig
 **Bug fixes**
 
 - Update the JRA55 tx1 atm forcing dataset [#876](https://github.com/CICE-Consortium/CICE/pull/876)
-- Fix the mesh check method in the nuopc/cmeps coupling layer [#873](https://github.com/CICE-Consortium/CICE/pull/873)
-- Fix error in the computation of N and E grid values when TLON, TLAT, ANGLET are on the CICE grid file.  [#899](https://github.com/CICE-Consortium/CICE/pull/899)
 - Fix bug in lateral melt in Icepack (**This changes all results**) [#902](https://github.com/CICE-Consortium/CICE/pull/902)
+- Fix error in the computation of N and E grid values when TLON, TLAT, ANGLET are on the CICE grid file.  [#899](https://github.com/CICE-Consortium/CICE/pull/899)
+- Fix the mesh check method in the nuopc/cmeps coupling layer [#873](https://github.com/CICE-Consortium/CICE/pull/873)
 
 **Enhancements**
 
