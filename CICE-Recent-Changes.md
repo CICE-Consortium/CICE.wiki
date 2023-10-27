@@ -17,7 +17,7 @@ By:  T. Craig
 **Major Changes**
 
 - Update areafact calculation remapping advection and set l_fixed_area to true for C grid solutions (**This changes answers slightly with remap advection and improves the C-grid solutions**) [#849](https://github.com/CICE-Consortium/CICE/pull/849)
-- Update Icepack to version with E3SM initial integration modification.  Update CICE to be compatible.  (**This changes temperature values on restart files where ice does not exist but is bit-for-bit otherwise**) [#879](https://github.com/CICE-Consortium/CICE/pull/879)
+- Update Icepack to version with E3SM initial integration modification.  Update CICE to be compatible.  (**This changes temperature values on restart files where ice does not exist but is bit-for-bit otherwise.  This also changes some Icepack intefaces**) [#879](https://github.com/CICE-Consortium/CICE/pull/879)
   - Update snicar shortwave/aerosol optics implementation, add snicar tests
   - Add Tf argument to several Icepack subroutine interfaces
   - Cleanup/remove several static Icepack subroutine arguments
