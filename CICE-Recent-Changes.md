@@ -2,7 +2,7 @@
 
 ##
 
-Date of last update:  11 Sept 2023
+Date of last update:  26 Oct 2023
 
 By:  T. Craig
 
@@ -13,11 +13,36 @@ By:  T. Craig
 
 **Important NOTES**
 
+
 **Major Changes**
+
+- Update areafact calculation remapping advection and set l_fixed_area to true for C grid solutions (**This changes answers slightly with remap advection and improves the C-grid solutions**) [#849](https://github.com/CICE-Consortium/CICE/pull/849)
+- Update Icepack to version with E3SM initial integration modification.  Update CICE to be compatible.  (**This changes temperature values on restart files where ice does not exist but is bit-for-bit otherwise**) [#879](https://github.com/CICE-Consortium/CICE/pull/879)
+  - Update snicar shortwave/aerosol optics implementation
+  - Add Tf argument to several Icepack subroutine interfaces
+  - Cleanup/remove several static Icepack subroutine arguments
+  - Update snow physics control
+  - Update CICE driver and coupling layers as needed
+- Update the tfrz_options settings for some configurations (**This changes answers for those configurations**) [#883](https://github.com/CICE-Consortium/CICE/pull/883)
 
 **Bug fixes**
 
+- Update the JRA55 tx1 atm forcing dataset [#876](https://github.com/CICE-Consortium/CICE/pull/876)
+- Fix the mesh check method in the nuopc/cmeps coupling layer [#873](https://github.com/CICE-Consortium/CICE/pull/873)
+
 **Enhancements**
+
+- Add cpl_frazil and update use of update_ocn_f consistent with upgrades to Icepack [#889](https://github.com/CICE-Consortium/CICE/pull/889)
+- Add atm_data_version namelist to control JRA55 atm forcing file versioning [#876](https://github.com/CICE-Consortium/CICE/pull/876)
+- Update computation of intermediate quantities for the seabed stress (**This changes answers for C-grid with seabed stress turned on**) [#893](https://github.com/CICE-Consortium/CICE/pull/893)
+- Change nuopc/cmeps coupling layer to use CESM style field names [#869](https://github.com/CICE-Consortium/CICE/pull/869)
+- Add single channel test cases [#875](https://github.com/CICE-Consortium/CICE/pull/875)
+- Port to Perlmutter [#882](https://github.com/CICE-Consortium/CICE/pull/882)
+- Add CPP NO_SNICARHC to turn off hardcoded 5-band dEdd tables in Icepack.  By default this is on.  [#886](https://github.com/CICE-Consortium/CICE/pull/886)
+- Remove the cicedynB link, provided temporarily for backwards compatibility when the directory was renamed to cicedyn.  [#887](https://github.com/CICE-Consortium/CICE/pull/887)
+- Update input data path on Derecho [#890](https://github.com/CICE-Consortium/CICE/pull/890)
+
 
 **Documentation**
 
+- Update documentation [#849](https://github.com/CICE-Consortium/CICE/pull/849), [#879](https://github.com/CICE-Consortium/CICE/pull/879), [#888](https://github.com/CICE-Consortium/CICE/pull/888), [#898](https://github.com/CICE-Consortium/CICE/pull/898)
