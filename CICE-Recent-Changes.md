@@ -45,6 +45,7 @@ By:  T. Craig
 - Add CPP NO_SNICARHC to turn off hardcoded 5-band dEdd tables in Icepack.  By default this is on.  [#886](https://github.com/CICE-Consortium/CICE/pull/886)
 - Remove the cicedynB link, provided temporarily for backwards compatibility when the directory was renamed to cicedyn.  [#887](https://github.com/CICE-Consortium/CICE/pull/887)
 - Update input data path on Derecho [#890](https://github.com/CICE-Consortium/CICE/pull/890)
+- Update Icepack [#879](https://github.com/CICE-Consortium/CICE/pull/879),[#886](https://github.com/CICE-Consortium/CICE/pull/886), [#902](https://github.com/CICE-Consortium/CICE/pull/902), [#903](https://github.com/CICE-Consortium/CICE/pull/903)
 
 **Documentation**
 
