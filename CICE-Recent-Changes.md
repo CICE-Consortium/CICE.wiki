@@ -35,7 +35,7 @@ By:  T. Craig
 - Update calculation of max_blocks=-1, compute exact number of blocks per task and allow that to vary by task.  Fix a couple bugs related to having different numbers of max_blocks per task.  [#954](https://github.com/CICE-Consortium/CICE/pull/954)
 - Updated single channel test's use of Fortran "huge", switch to local large values due to problems with MPI. [#922](https://github.com/CICE-Consortium/CICE/pull/922)
 - Add reusuable subroutine ice_memusage_allocErr to check allocation and deallocation errors [#954](https://github.com/CICE-Consortium/CICE/pull/954)
-- Update Icepack version.  [#913](https://github.com/CICE-Consortium/CICE/pull/913) [#955](https://github.com/CICE-Consortium/CICE/pull/955)
+- Update Icepack version.  [#913](https://github.com/CICE-Consortium/CICE/pull/913), [#955](https://github.com/CICE-Consortium/CICE/pull/955)
 - Update opticep unit tests to use latest main code. [#913](https://github.com/CICE-Consortium/CICE/pull/913)
 - Update github actions testing related to MacOS upgrade. [#922](https://github.com/CICE-Consortium/CICE/pull/922), [#948](https://github.com/CICE-Consortium/CICE/pull/948)
 - Update DMI nuopc driver.  Add missing logical variable timer_states.  [#910](https://github.com/CICE-Consortium/CICE/pull/910)
