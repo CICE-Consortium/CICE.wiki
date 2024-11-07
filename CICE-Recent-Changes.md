@@ -2,7 +2,7 @@
 
 ##
 
-Date of last update:  9 Oct 2024
+Date of last update:  7 Nov 2024
 
 By:  E. Hunke
 
@@ -14,6 +14,8 @@ By:  E. Hunke
 
 **Bug fixes**
 
+* Update the floe size distribution implementation and interfaces per changes in icepack [#975](https://github.com/CICE-Consortium/CICE/pull/975) **Changes answers for all results** 
+* Fix icepack_aggregate arguments in ice_precribed_mod.F90 [#980](https://github.com/CICE-Consortium/CICE/pull/980)
 * Confirm backward compatibility for PIO reads on non-parallel files [#966](https://github.com/CICE-Consortium/CICE/pull/966)
 * pio_errorhandling call was in the wrong location [#973](https://github.com/CICE-Consortium/CICE/pull/973)
 
@@ -21,9 +23,18 @@ By:  E. Hunke
 
 * Access alternative congelation ice formulation in icepack [#965](https://github.com/CICE-Consortium/CICE/pull/965)
 * Update CICE plotting tools, Update izumi_nag port, Update Icepack [#958](https://github.com/CICE-Consortium/CICE/pull/958)
-* Changes shr_file to shr_log [#960](https://github.com/CICE-Consortium/CICE/pull/960)
+* Change shr_file to shr_log [#960](https://github.com/CICE-Consortium/CICE/pull/960)
 * Enable prescribed ice for UFS [#964](https://github.com/CICE-Consortium/CICE/pull/964)
-* Write restart at end of run via NUOPC component attribute & Initialize cpl_scalar field when created for UFS [#969](https://github.com/CICE-Consortium/CICE/pull/969)
+* NUOPC/CMEPS driver
+    * Write restart at end of run via NUOPC component attribute & Initialize cpl_scalar field when created for UFS [#969](https://github.com/CICE-Consortium/CICE/pull/969)
+    * Reduce prints in shr_orbital [#981](https://github.com/CICE-Consortium/CICE/pull/981)
+    * Check for REST_OPTION = 'end' and whether stop_ymd is the same interval as the restarts; fix pointer file names when multiple instances are turned on. [#990](https://github.com/CICE-Consortium/CICE/pull/990)
+    * Allow the driver to set msec [#991](https://github.com/CICE-Consortium/CICE/pull/991)
+* Grid
+    * Allow kmt variable to be named "mask" [#985](https://github.com/CICE-Consortium/CICE/pull/985)
+    * Allow a single processor to read netcdf variables that are not of size nx_global by ny_global [#985](https://github.com/CICE-Consortium/CICE/pull/985)
+    * Split reading the mask and grid into separate subroutines [#985](https://github.com/CICE-Consortium/CICE/pull/985)
+    * Deprecate the ORCA grid [#986](https://github.com/CICE-Consortium/CICE/pull/986)
 * Machine port [#974](https://github.com/CICE-Consortium/CICE/pull/974)
 
 **Documentation**
@@ -35,3 +46,5 @@ By:  E. Hunke
 **Important NOTES**
 
 Describe BGC changes to interface etc in more detail
+
+Include Jim Edwards as author
