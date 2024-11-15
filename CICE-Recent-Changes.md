@@ -2,9 +2,9 @@
 
 ##
 
-Date of last update:  7 Nov 2024
+Date of last update:  15 Nov 2024
 
-By:  E. Hunke
+By:  T. Craig
 
 [Last numbered release](https://github.com/CICE-Consortium/CICE/releases): CICE 6.5.1 (May 20, 2024)
 
@@ -25,8 +25,9 @@ By:  E. Hunke
 * Update CICE plotting tools, Update izumi_nag port, Update Icepack [#958](https://github.com/CICE-Consortium/CICE/pull/958)
 * Change shr_file to shr_log [#960](https://github.com/CICE-Consortium/CICE/pull/960)
 * Enable prescribed ice for UFS [#964](https://github.com/CICE-Consortium/CICE/pull/964)
+* Add PIO finalize calls to improve PIO cleanup.  Avoids an abort due to too many MPI communicators when writing lots of files.  Add a new test to write hourly files for a 1 year test run.  [#964](https://github.com/CICE-Consortium/CICE/pull/964)
 * NUOPC/CMEPS driver
-    * Write restart at end of run via NUOPC component attribute & Initialize cpl_scalar field when created for UFS [#969](https://github.com/CICE-Consortium/CICE/pull/969)
+    * Write restart at end of run via NUOPC component attribute & Initialize cpl_scalar field when created for UFS [#995](https://github.com/CICE-Consortium/CICE/pull/995)
     * Reduce prints in shr_orbital [#981](https://github.com/CICE-Consortium/CICE/pull/981)
     * Check for REST_OPTION = 'end' and whether stop_ymd is the same interval as the restarts; fix pointer file names when multiple instances are turned on. [#990](https://github.com/CICE-Consortium/CICE/pull/990)
     * Allow the driver to set msec [#991](https://github.com/CICE-Consortium/CICE/pull/991)
