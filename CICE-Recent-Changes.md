@@ -38,7 +38,7 @@ By:  T. Craig
     * Allow a single processor to read netcdf variables that are not of size nx_global by ny_global [#985](https://github.com/CICE-Consortium/CICE/pull/985)
     * Split reading the mask and grid into separate subroutines [#985](https://github.com/CICE-Consortium/CICE/pull/985)
     * Deprecate the ORCA grid [#986](https://github.com/CICE-Consortium/CICE/pull/986)
-* Update opticep unit test to hand new dsnow optional arguments in Icepack [#998](https://github.com/CICE-Consortium/CICE/pull/998)
+* Update opticep unit test to handle new dsnow optional arguments in Icepack [#998](https://github.com/CICE-Consortium/CICE/pull/998)
 * Machine port [#974](https://github.com/CICE-Consortium/CICE/pull/974), Update izumi_nag port [#958](https://github.com/CICE-Consortium/CICE/pull/958)
 
 **Documentation**
