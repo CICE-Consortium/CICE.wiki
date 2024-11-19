@@ -15,7 +15,7 @@ By:  T. Craig
 **Bug fixes**
 
 * Update the floe size distribution implementation and interfaces per changes in icepack [#975](https://github.com/CICE-Consortium/CICE/pull/975) **Changes answers for all results** 
-* Fix icepack_aggregate arguments in ice_precribed_mod.F90 [#980](https://github.com/CICE-Consortium/CICE/pull/980)
+* Fix icepack_aggregate arguments in ice_prescribed_mod.F90 [#980](https://github.com/CICE-Consortium/CICE/pull/980)
 * Confirm backward compatibility for PIO reads on non-parallel files [#966](https://github.com/CICE-Consortium/CICE/pull/966)
 * Add PIO finalize calls to improve PIO cleanup.  Avoids an abort due to too many MPI communicators when writing lots of files.  Add a new test to write hourly files for a 1 year test run.  [#964](https://github.com/CICE-Consortium/CICE/pull/964)
 * pio_errorhandling call was in the wrong location [#973](https://github.com/CICE-Consortium/CICE/pull/973)
