@@ -17,7 +17,7 @@ By:  T. Craig
 * Update the floe size distribution implementation and interfaces per changes in icepack [#975](https://github.com/CICE-Consortium/CICE/pull/975) **Changes answers for all results** 
 * Fix icepack_aggregate arguments in ice_prescribed_mod.F90 [#980](https://github.com/CICE-Consortium/CICE/pull/980)
 * Confirm backward compatibility for PIO reads on non-parallel files [#966](https://github.com/CICE-Consortium/CICE/pull/966)
-* Add PIO finalize calls to improve PIO cleanup.  Avoids an abort due to too many MPI communicators when writing lots of files.  Add a new test to write hourly files for a 1 year test run.  [#964](https://github.com/CICE-Consortium/CICE/pull/964)
+* Add PIO finalize calls to improve PIO cleanup.  Avoids an abort due to too many MPI communicators when writing lots of files.  Add a new test to write hourly files for a 1 year test run.  [#995](https://github.com/CICE-Consortium/CICE/pull/995)
 * pio_errorhandling call was in the wrong location [#973](https://github.com/CICE-Consortium/CICE/pull/973)
 
 **Enhancements**
@@ -27,7 +27,6 @@ By:  T. Craig
 * Update CICE plotting tools [#958](https://github.com/CICE-Consortium/CICE/pull/958)
 * Change shr_file to shr_log [#960](https://github.com/CICE-Consortium/CICE/pull/960)
 * Enable prescribed ice for UFS [#964](https://github.com/CICE-Consortium/CICE/pull/964)
-* Add pio_finalize calls to support many files per run [#995](https://github.com/CICE-Consortium/CICE/pull/995)
 * NUOPC/CMEPS driver
     * Write restart at end of run via NUOPC component attribute & Initialize cpl_scalar field when created for UFS [#984](https://github.com/CICE-Consortium/CICE/pull/984)
     * Reduce prints in shr_orbital [#981](https://github.com/CICE-Consortium/CICE/pull/981)
