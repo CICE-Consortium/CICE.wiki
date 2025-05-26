@@ -2,9 +2,9 @@
 
 ##
 
-Date of last update:  5 May 2025
+Date of last update:  25 May 2025
 
-By:  E. Hunke
+By:  T. Craig
 
 [Last numbered release](https://github.com/CICE-Consortium/CICE/releases): CICE 6.6.0 (Nov 19, 2024)
 
@@ -28,11 +28,17 @@ By:  E. Hunke
 * [#1017](https://github.com/CICE-Consortium/CICE/pull/1017) Deprecate zsalinity 
 * [#1019](https://github.com/CICE-Consortium/CICE/pull/1019) Port to blueback 
 * [#1021](https://github.com/CICE-Consortium/CICE/pull/1021) Update blueback for automated testing 
+* [#1023](https://github.com/CICE-Consortium/CICE/pull/1023) Update initial date in nuopc/cmeps driver
+* [#1025](https://github.com/CICE-Consortium/CICE/pull/1025) Update method to check test jobs are completed for automated test reporting to make the method more robust.
+* [#1028](https://github.com/CICE-Consortium/CICE/pull/1028) Update set_version_numbers.csh to automatically update the zenodo template, .zenodo.json.
+* [#1029](https://github.com/CICE-Consortium/CICE/pull/1029) Updated the character length of stdname in the nuopc/cmeps driver
+* [#1032](https://github.com/CICE-Consortium/CICE/pull/1032) Update Icepack to #cfdf8cc9cb73d5
+
 
 **Documentation**
-* [#1007](https://github.com/CICE-Consortium/CICE/pull/1007) Update copyright to 2025
+* [#1007](https://github.com/CICE-Consortium/CICE/pull/1007), [#1027](https://github.com/CICE-Consortium/CICE/pull/1027), [#1030](https://github.com/CICE-Consortium/CICE/pull/1030), [#1032](https://github.com/CICE-Consortium/CICE/pull/1032) Update Copyright, Distribution Policy, and License
 * [#1015](https://github.com/CICE-Consortium/CICE/pull/1015) Update history units and conversion factors, sphinx-bibtex version 
-
+* [#1032](https://github.com/CICE-Consortium/CICE/pull/1032) Update version number to CICE6.6.1
 ## 
 
 **Important NOTES**
