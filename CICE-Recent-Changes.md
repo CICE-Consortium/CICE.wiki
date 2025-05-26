@@ -13,7 +13,7 @@ By:  T. Craig
 
 **Bug fixes**
 * [#999](https://github.com/CICE-Consortium/CICE/pull/999) Fix outgoing lw for history and coupling
-* [#1002](https://github.com/CICE-Consortium/CICE/pull/1002) Update Icepack to fix hocn and flushing velocity issue - **changes answers**
+* [#1002](https://github.com/CICE-Consortium/CICE/pull/1002) Update Icepack to #43ead56380b to fix hocn and flushing velocity issue - **changes answers**
 * [#1015](https://github.com/CICE-Consortium/CICE/pull/1015) Update Icepack to fix surface flux arguments and BGC bug - **changes answers for BGC**
 * [#1018](https://github.com/CICE-Consortium/CICE/pull/1018) Remove 1:len specification in MPI boundary calls for the nvhpc compiler
 
