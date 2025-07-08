@@ -2,9 +2,9 @@
 
 ##
 
-Date of last update:  25 May 2025
+Date of last update:  8 July 2025
 
-By:  T. Craig
+By:  E. Hunke
 
 [Last numbered release](https://github.com/CICE-Consortium/CICE/releases): CICE 6.6.0 (Nov 19, 2024)
 
@@ -24,6 +24,8 @@ By:  T. Craig
 * [#1003](https://github.com/CICE-Consortium/CICE/pull/1003) Update derecho gnu to add coverage capability with lcov
 * [#1005](https://github.com/CICE-Consortium/CICE/pull/1005) Add ability to write out one-time grid history file
 * [#1006](https://github.com/CICE-Consortium/CICE/pull/1006) Update rectangular (box) configurations - **changes answers for some box tests**
+* [#1012](https://github.com/CICE-Consortium/CICE/pull/1012) Add a semi-implicit thermodynamic coupling option, enforce mass and energy conservation for sublimation and deposition, and enable photosynthetic radiation, as needed for the GEOS model.
+* [#1013](https://github.com/CICE-Consortium/CICE/pull/1013) Port to gaea 
 * [#1016](https://github.com/CICE-Consortium/CICE/pull/1016) Migrate dynamics thresholds to namelist and rename 
 * [#1017](https://github.com/CICE-Consortium/CICE/pull/1017) Deprecate zsalinity 
 * [#1019](https://github.com/CICE-Consortium/CICE/pull/1019) Port to blueback 
@@ -34,11 +36,12 @@ By:  T. Craig
 * [#1029](https://github.com/CICE-Consortium/CICE/pull/1029) Updated the character length of stdname in the nuopc/cmeps driver
 * [#1032](https://github.com/CICE-Consortium/CICE/pull/1032) Update Icepack to #cfdf8cc9cb73d5
 
-
 **Documentation**
 * [#1007](https://github.com/CICE-Consortium/CICE/pull/1007), [#1027](https://github.com/CICE-Consortium/CICE/pull/1027), [#1030](https://github.com/CICE-Consortium/CICE/pull/1030), [#1032](https://github.com/CICE-Consortium/CICE/pull/1032) Update Copyright, Distribution Policy, and License
 * [#1015](https://github.com/CICE-Consortium/CICE/pull/1015) Update history units and conversion factors, sphinx-bibtex version 
+* [#1024](https://github.com/CICE-Consortium/CICE/pull/1024) Properly rename the calendar CICE uses with leap years as proleptic_gregorian rather than greogorian. 
 * [#1032](https://github.com/CICE-Consortium/CICE/pull/1032) Update version number to CICE6.6.1
+
 ## 
 
 **Important NOTES**
