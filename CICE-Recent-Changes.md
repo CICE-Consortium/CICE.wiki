@@ -2,7 +2,7 @@
 
 ##
 
-Date of last update:  8 July 2025
+Date of last update:  9 July 2025
 
 By:  E. Hunke
 
@@ -35,12 +35,14 @@ By:  E. Hunke
 * [#1028](https://github.com/CICE-Consortium/CICE/pull/1028) Update set_version_numbers.csh to automatically update the zenodo template, .zenodo.json.
 * [#1029](https://github.com/CICE-Consortium/CICE/pull/1029) Updated the character length of stdname in the nuopc/cmeps driver
 * [#1032](https://github.com/CICE-Consortium/CICE/pull/1032) Update Icepack to #cfdf8cc9cb73d5
+* [#1034](https://github.com/CICE-Consortium/CICE/pull/1034) Changed edge flux adjustment flag from l_fixed_area to l_edge_flux_adj
 
 **Documentation**
 * [#1007](https://github.com/CICE-Consortium/CICE/pull/1007), [#1027](https://github.com/CICE-Consortium/CICE/pull/1027), [#1030](https://github.com/CICE-Consortium/CICE/pull/1030), [#1032](https://github.com/CICE-Consortium/CICE/pull/1032) Update Copyright, Distribution Policy, and License
 * [#1015](https://github.com/CICE-Consortium/CICE/pull/1015) Update history units and conversion factors, sphinx-bibtex version 
 * [#1024](https://github.com/CICE-Consortium/CICE/pull/1024) Properly rename the calendar CICE uses with leap years as proleptic_gregorian rather than greogorian. 
 * [#1032](https://github.com/CICE-Consortium/CICE/pull/1032) Update version number to CICE6.6.1
+* [#1034](https://github.com/CICE-Consortium/CICE/pull/1034) Modifications to the documentation for C-grid remapping and edge flux adjustment method
 
 ## 
 
