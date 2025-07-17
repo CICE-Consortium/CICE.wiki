@@ -16,6 +16,7 @@ By:  E. Hunke
 * [#1002](https://github.com/CICE-Consortium/CICE/pull/1002) Update Icepack to #43ead56380b to fix hocn and flushing velocity issue - **changes answers**
 * [#1015](https://github.com/CICE-Consortium/CICE/pull/1015) Update Icepack to fix surface flux arguments and BGC bug - **changes answers for BGC**
 * [#1018](https://github.com/CICE-Consortium/CICE/pull/1018) Remove 1:len specification in MPI boundary calls for the nvhpc compiler
+* [#1020](https://github.com/CICE-Consortium/CICE/pull/1020), [#1036](https://github.com/CICE-Consortium/CICE/pull/1036) Add new sea-level pond scheme
 
 **Enhancements**
 * [#993](https://github.com/CICE-Consortium/CICE/pull/993) Add support for mom (supergrid) grid format
