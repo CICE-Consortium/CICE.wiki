@@ -2,9 +2,9 @@
 
 ##
 
-Date of last update:  17 July 2025
+Date of last update:  20 July 2025
 
-By:  E. Hunke
+By:  T. Craig
 
 [Last numbered release](https://github.com/CICE-Consortium/CICE/releases): CICE 6.6.0 (Nov 19, 2024)
 
@@ -44,6 +44,7 @@ By:  E. Hunke
 * [#1024](https://github.com/CICE-Consortium/CICE/pull/1024) Properly rename the calendar CICE uses with leap years as proleptic_gregorian rather than greogorian. 
 * [#1032](https://github.com/CICE-Consortium/CICE/pull/1032) Update version number to CICE6.6.1
 * [#1034](https://github.com/CICE-Consortium/CICE/pull/1034) Modifications to the documentation for C-grid remapping and edge flux adjustment method
+* [#1037](https://github.com/CICE-Consortium/CICE/pull/1037) Update zenodo author list
 
 ## 
 
