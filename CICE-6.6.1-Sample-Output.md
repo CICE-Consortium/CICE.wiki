@@ -14,7 +14,7 @@ conda activate cice
 [cice.bldlog.250721-130403.txt](https://github.com/user-attachments/files/21354960/cice.bldlog.250721-130403.txt)
 [cice.runlog.250721-131323.txt](https://github.com/user-attachments/files/21354961/cice.runlog.250721-131323.txt)
 
-<img width="1991" height="1395" alt="total_ice_area_CICE6 6 1" src="https://github.com/user-attachments/assets/636e5b67-6cc5-4265-9c0c-fa2ad1848e5d" />
+<img alt="total_ice_area_CICE6 6 1" src="https://github.com/user-attachments/assets/636e5b67-6cc5-4265-9c0c-fa2ad1848e5d" />
 <img width="1991" height="1395" alt="total_ice_extent_CICE6 6 1" src="https://github.com/user-attachments/assets/0be18bc6-d083-4952-b930-3ede62e187f2" />
 <img width="1991" height="1395" alt="total_ice_volume_CICE6 6 1" src="https://github.com/user-attachments/assets/7ffb8618-f1ce-4042-b8ed-cd4d0cb0d67e" />
 <img width="1991" height="1395" alt="total_snw_volume_CICE6 6 1" src="https://github.com/user-attachments/assets/f6e3f734-d203-4844-bf47-7af1cac73097" />
