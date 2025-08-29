@@ -2,7 +2,7 @@
 
 ##
 
-Date of last update:  20 July 2025
+Date of last update:  29 Aug 2025
 
 By:  T. Craig
 
@@ -14,7 +14,17 @@ By:  T. Craig
 
 **Enhancements**
 
+* [#1049](https://github.com/CICE-Consortium/CICE/pull/1046) Update Icepack to #f9789c2f325993c0af
+* [#1045](https://github.com/CICE-Consortium/CICE/pull/1045) Update CICE file reading to deal with possibility of NaNs on file
+* [#1046](https://github.com/CICE-Consortium/CICE/pull/1046) Update Icepack to #6a5c51e9e6c64 which includes improvement to zap_small_areas for vicen and vsnon
+* [#1043](https://github.com/CICE-Consortium/CICE/pull/1043) Update NOAA Gaeac5 port and port to NOAA Gaeac6
+* [#1041](https://github.com/CICE-Consortium/CICE/pull/1041) Update Carpenter port, update intel compilers, add inteloneapi, workaround debug compiler flag -fpe0 error
+* [#1039](https://github.com/CICE-Consortium/CICE/pull/1039) Port to NOAA Ursa
+
 **Documentation**
+
+* [#1049](https://github.com/CICE-Consortium/CICE/pull/1049) Update Copyright and version number
+* [#1040](https://github.com/CICE-Consortium/CICE/pull/1040), [#1042](https://github.com/CICE-Consortium/CICE/pull/1042) Update zenodo template
 
 ## 
 
