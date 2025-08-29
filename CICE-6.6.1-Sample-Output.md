@@ -11,24 +11,23 @@ conda activate cice
 ./ciceplots.csh
 ```
 
-[cice.bldlog.250721-130403.txt](https://github.com/user-attachments/files/21354960/cice.bldlog.250721-130403.txt)<br>
-[cice.runlog.250721-131323.txt](https://github.com/user-attachments/files/21354961/cice.runlog.250721-131323.txt)<br>
+[cice.bldlog.250721-130403.txt](https://github.com/user-attachments/files/21354960/cice.bldlog.250721-130403.txt)
+[cice.runlog.250721-131323.txt](https://github.com/user-attachments/files/21354961/cice.runlog.250721-131323.txt)
 
-<img alt="total_ice_area_CICE6 6 2" src="https://github.com/user-attachments/assets/cb012f12-5a32-4689-9082-4b9b1d075f44" />
-<img alt="total_ice_extent_CICE6 6 2" src="https://github.com/user-attachments/assets/781a67f9-3b3b-4f3b-b137-32fe188f0cee" />
-<img alt="total_ice_volume_CICE6 6 2" src="https://github.com/user-attachments/assets/f01cb14b-d860-482d-8dff-2e4137bd0e93" />
-<img alt="total_snw_volume_CICE6 6 2" src="https://github.com/user-attachments/assets/df4c7e20-f7ec-46a2-af07-dc186189ba56" />
-<img alt="rms_ice_speed_CICE6 6 2" src="https://github.com/user-attachments/assets/e3bbc921-daac-4a0c-9e9d-4d9136bd3f30" />
-<img alt="aice_nh_Mar12" src="https://github.com/user-attachments/assets/5f67c9c1-c48a-4b84-85d5-19148ec1e28e" />
-<img alt="aice_nh_Sep12" src="https://github.com/user-attachments/assets/dd1689ae-16c3-4236-b945-e5f43c6a1dbf" />
-<img alt="aice_sh_Mar12" src="https://github.com/user-attachments/assets/29bf413b-1793-4e7e-a38e-6e9f93e77993" />
-<img alt="aice_sh_Sep12" src="https://github.com/user-attachments/assets/51464acc-9efd-4432-8bd0-962f9259af61" />
-<img alt="hi_nh_Mar12" src="https://github.com/user-attachments/assets/3862fd87-b1c6-4f17-917d-185004eed025" />
-<img alt="hi_nh_Sep12" src="https://github.com/user-attachments/assets/f05ba4f6-3990-4b61-a563-11f475f0b14a" />
-<img alt="hi_sh_Mar12" src="https://github.com/user-attachments/assets/00340db8-627e-4c15-9fe3-b62a5b8bcb5e" />
-<img alt="hi_sh_Sep12" src="https://github.com/user-attachments/assets/1fc3791a-dd1d-4b88-aa43-3888e70d2bfc" />
-<img alt="hs_nh_Mar12" src="https://github.com/user-attachments/assets/4c94e5e3-74d7-492e-93db-109855e2fad8" />
-<img alt="hs_nh_Sep12" src="https://github.com/user-attachments/assets/977e7ce0-9dd4-486e-99fe-e230339fcfcd" />
-<img alt="hs_sh_Mar12" src="https://github.com/user-attachments/assets/930b45e7-c134-4285-a94d-e01dfa428e2f" />
-<img alt="hs_sh_Sep12" src="https://github.com/user-attachments/assets/273790d5-f78e-48c2-82c4-a7ffe7d92b7b" />
-
+<img alt="total_ice_area_CICE6 6 1" src="https://github.com/user-attachments/assets/636e5b67-6cc5-4265-9c0c-fa2ad1848e5d" />
+<img alt="total_ice_extent_CICE6 6 1" src="https://github.com/user-attachments/assets/0be18bc6-d083-4952-b930-3ede62e187f2" />
+<img alt="total_ice_volume_CICE6 6 1" src="https://github.com/user-attachments/assets/7ffb8618-f1ce-4042-b8ed-cd4d0cb0d67e" />
+<img alt="total_snw_volume_CICE6 6 1" src="https://github.com/user-attachments/assets/f6e3f734-d203-4844-bf47-7af1cac73097" />
+<img alt="rms_ice_speed_CICE6 6 1" src="https://github.com/user-attachments/assets/69963f71-8b10-4e4f-96d4-df6c76482968" />
+<img alt="aice_nh_Mar12" src="https://github.com/user-attachments/assets/89ebd22a-4fe9-40b9-a4d2-2320ae986174" />
+<img alt="aice_nh_Sep12" src="https://github.com/user-attachments/assets/e5d5957b-b089-44c4-bc5c-377c47995365" />
+<img alt="aice_sh_Mar12" src="https://github.com/user-attachments/assets/fd4e190c-cb5b-4745-b17e-897146ca4d26" />
+<img alt="aice_sh_Sep12" src="https://github.com/user-attachments/assets/4f531f0d-3b94-486f-8525-064e378f9cb0" />
+<img alt="hi_nh_Mar12" src="https://github.com/user-attachments/assets/7a56472b-41f2-4632-b6a3-976e5f5cfa0a" />
+<img alt="hi_nh_Sep12" src="https://github.com/user-attachments/assets/d3855da9-25e3-4466-be15-69f81332e8cd" />
+<img alt="hi_sh_Mar12" src="https://github.com/user-attachments/assets/35a7ea6f-ac18-49be-9ac1-48b9c58c23a4" />
+<img alt="hi_sh_Sep12" src="https://github.com/user-attachments/assets/e3b5d04a-79f7-4a28-a332-997093586962" />
+<img alt="hs_nh_Mar12" src="https://github.com/user-attachments/assets/72cc9ef0-0a48-47a7-9fea-5488f403bff2" />
+<img alt="hs_nh_Sep12" src="https://github.com/user-attachments/assets/a065d35c-27a4-4663-b323-d18a2599b76c" />
+<img alt="hs_sh_Mar12" src="https://github.com/user-attachments/assets/553ca3a0-d7d3-4fbd-97c7-defb6337a790" />
+<img alt="hs_sh_Sep12" src="https://github.com/user-attachments/assets/3b02278d-d772-4d9f-ba9c-c942fe507d4d" />
