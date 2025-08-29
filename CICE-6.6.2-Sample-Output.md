@@ -10,3 +10,6 @@ conda activate cice
    (edit ciceplots.csh to point to the run directory, etc)
 ./ciceplots.csh
 ```
+
+[cice.bldlog.250829-033935.txt](https://github.com/user-attachments/files/22048692/cice.bldlog.250829-033935.txt)<br>
+[cice.runlog.250829-034152.txt](https://github.com/user-attachments/files/22048693/cice.runlog.250829-034152.txt)<br>
