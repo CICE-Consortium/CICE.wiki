@@ -11,7 +11,7 @@ By:  T. Craig
 **Major Changes**
 
 **Bug fixes**
-* [commit](https://github.com/CICE-Consortium/CICE/commit/bd30d63f3166b5dc1906cb31072ebb932fc9435a) Fix bug in ice restoring indices
+* [bd30d63](https://github.com/CICE-Consortium/CICE/commit/bd30d63f3166b5dc1906cb31072ebb932fc9435a) Fix bug in ice restoring indices.  **Changes answers ONLY for ice restoring cases**
 
 **Enhancements**
 * [#1050](https://github.com/CICE-Consortium/CICE/pull/1050) Update Boreas port
