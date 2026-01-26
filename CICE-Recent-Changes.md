@@ -11,8 +11,13 @@ By:  T. Craig
 **Major Changes**
 
 **Bug fixes**
+* [commit](https://github.com/CICE-Consortium/CICE/commit/bd30d63f3166b5dc1906cb31072ebb932fc9435a) Fix bug in ice restoring indices
 
 **Enhancements**
+* [#1050](https://github.com/CICE-Consortium/CICE/pull/1050) Update Boreas port
+* [#1052](https://github.com/CICE-Consortium/CICE/pull/1052) Update job completion checking script for automated testing
+* [#1031](https://github.com/CICE-Consortium/CICE/pull/1031) Support restart pointer files with datestamps
+
 
 **Documentation**
 
