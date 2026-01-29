@@ -14,7 +14,7 @@ By:  T. Craig
 
 
 **Bug fixes**
-* [#1089](https://github.com/CICE-Consortium/CICE/pull/1089) Update Icepack to #daa41638c6cef, enforce minimum snow grain radius **THIS CHANGES ANSWERS for snow and bgc configurations**
+* [#1089](https://github.com/CICE-Consortium/CICE/pull/1089) Update Icepack to #daa41638c6cef, enforce minimum snow grain radius. **THIS CHANGES ANSWERS for snow and bgc configurations**
 * [bd30d63](https://github.com/CICE-Consortium/CICE/commit/bd30d63f3166b5dc1906cb31072ebb932fc9435a) Fix bug in ice restoring indices.  **THIS CHANGES ANSWERS for ice restoring configurations**
 
 **Enhancements**
