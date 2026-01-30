@@ -11,8 +11,8 @@ conda activate cice
 ./ciceplots.csh
 ```
 
-[cice.bldlog.260128-132251.txt](https://github.com/user-attachments/files/24973157/cice.bldlog.260128-132251.txt)
-[cice.runlog.260128-134906.txt](https://github.com/user-attachments/files/24973158/cice.runlog.260128-134906.txt)
+[cice.bldlog.260128-132251.txt](https://github.com/user-attachments/files/24973157/cice.bldlog.260128-132251.txt)<br>
+[cice.runlog.260128-134906.txt](https://github.com/user-attachments/files/24973158/cice.runlog.260128-134906.txt)<br>
 
 <img alt="total_ice_area_CICE6 6 3" src="https://github.com/user-attachments/assets/6923b55e-a9e2-4277-b06e-2a826f314515" />
 <img alt="total_ice_extent_CICE6 6 3" src="https://github.com/user-attachments/assets/9e639abf-7120-4e73-a088-d924cf2fc1ca" />
