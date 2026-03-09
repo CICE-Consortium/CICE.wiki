@@ -2,19 +2,24 @@
 
 ##
 
-Date of last update:  30 Jan 2026
+Date of last update:  9 Mar 2026
 
-By:  T. Craig
+By:  E. Hunke
 
 [Last numbered release](https://github.com/CICE-Consortium/CICE/releases): CICE 6.6.3 (Jan 30, 2026)
 
 **Major Changes**
 
 **Bug fixes**
+* updates and bug fixes for CMIP7 [#1088](https://github.com/CICE-Consortium/CICE/pull/1088)
+* update Icepack to enforce minimum snow grain radius [#1089](https://github.com/CICE-Consortium/CICE/pull/1089)
+* Update derecho shared batch job submission [#1091](https://github.com/CICE-Consortium/CICE/pull/1091)
+* Initialize worka for the 'sifb' history output [#1092](https://github.com/CICE-Consortium/CICE/pull/1092)
 
 **Enhancements**
 
 **Documentation**
+* update .zenodo.json author list [#1090](https://github.com/CICE-Consortium/CICE/pull/1090)
 
 ## 
 
