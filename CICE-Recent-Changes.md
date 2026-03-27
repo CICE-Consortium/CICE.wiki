@@ -11,12 +11,14 @@ By:  E. Hunke
 **Major Changes**
 
 **Bug fixes**
-* updates and bug fixes for CMIP7 [#1088](https://github.com/CICE-Consortium/CICE/pull/1088)
-* update Icepack to enforce minimum snow grain radius [#1089](https://github.com/CICE-Consortium/CICE/pull/1089)
+* Updates and bug fixes for CMIP7 [#1088](https://github.com/CICE-Consortium/CICE/pull/1088)
+* Update Icepack to enforce minimum snow grain radius [#1089](https://github.com/CICE-Consortium/CICE/pull/1089)
 * Update derecho shared batch job submission [#1091](https://github.com/CICE-Consortium/CICE/pull/1091)
 * Initialize worka for the 'sifb' history output [#1092](https://github.com/CICE-Consortium/CICE/pull/1092)
 
 **Enhancements**
+* Add zero-gradient and linear_extrap boundary conditions [#1094](https://github.com/CICE-Consortium/CICE/pull/1094)
+* Machine port to Betzy [#1098](https://github.com/CICE-Consortium/CICE/pull/1098)
 
 **Documentation**
 * update .zenodo.json author list [#1090](https://github.com/CICE-Consortium/CICE/pull/1090)
