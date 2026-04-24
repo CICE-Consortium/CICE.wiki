@@ -2,7 +2,7 @@
 
 ##
 
-Date of last update:  27 Mar 2026
+Date of last update:  24 Apr 2026
 
 By:  E. Hunke
 
@@ -19,9 +19,11 @@ By:  E. Hunke
 **Enhancements**
 * Add zero-gradient and linear_extrap boundary conditions [#1094](https://github.com/CICE-Consortium/CICE/pull/1094)
 * Machine port to Betzy [#1098](https://github.com/CICE-Consortium/CICE/pull/1098)
+* Remove references to no-longer-used fields [#1101](https://github.com/CICE-Consortium/CICE/pull/1101)
 
 **Documentation**
-* update .zenodo.json author list [#1090](https://github.com/CICE-Consortium/CICE/pull/1090)
+* Update .zenodo.json author list [#1090](https://github.com/CICE-Consortium/CICE/pull/1090)
+* Update snwredist documentation [#1100](https://github.com/CICE-Consortium/CICE/pull/1100)
 
 ## 
 
