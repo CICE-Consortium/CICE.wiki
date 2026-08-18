@@ -16,7 +16,7 @@ Results with calc_Tsfc=.false. have changed with a new flux limiter in Icepack. 
 
 **Major Changes**
 * Update halo and interior restoring capability.  This was a significant update to support regional grid features and to allow further testing and development.  [#1110](https://github.com/CICE-Consortium/CICE/pull/1110)
-* Merge the infrastructure comm/mpi and comm/serial code, add CPP NO_MPI to support serial builds if MPI is not available, add gather/scatter unit tester.  [#1127](https://github.com/CICE-Consortium/CICE/pull/1127)
+* Merge the infrastructure comm/mpi and comm/serial code, add CPP NO_MPI to support serial builds if MPI is not available, add gather/scatter unit tester.  [#1127](https://github.com/CICE-Consortium/CICE/pull/1127)[#1131](https://github.com/CICE-Consortium/CICE/pull/1131)
 
 **Bug fixes**
 * Updates and bug fixes for CMIP7 output [#1088](https://github.com/CICE-Consortium/CICE/pull/1088)
@@ -34,6 +34,7 @@ Results with calc_Tsfc=.false. have changed with a new flux limiter in Icepack. 
 * Fix datatypes in the haloUpdate code.  This does not impact results.  [#1104](https://github.com/CICE-Consortium/CICE/pull/1104)
 * Update derecho intel and inteloneapi ports [#1107](https://github.com/CICE-Consortium/CICE/pull/1107)
 * Update blueback port [#1121](https://github.com/CICE-Consortium/CICE/pull/1121)
+* Update carpenter port [#1131](https://github.com/CICE-Consortium/CICE/pull/1131)
 * Add mpif08 unit test [#1107](https://github.com/CICE-Consortium/CICE/pull/1107)
 * Add UFS tracing instrumentation to nuopc/cmeps driver [#1075](https://github.com/CICE-Consortium/CICE/pull/1075)
 * Fixed several minor bugs in recent implementations, all changes are bit-for-bit.  Includes length of character string, removal of redundant code, setting the missing value when reading netcdf files, and uninitialized fill values [#1118](https://github.com/CICE-Consortium/CICE/pull/1118) [#1122](https://github.com/CICE-Consortium/CICE/pull/1122)
