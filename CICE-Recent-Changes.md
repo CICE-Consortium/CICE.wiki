@@ -16,7 +16,7 @@ Results with calc_Tsfc=.false. have changed with a new flux limiter in Icepack. 
 
 **Major Changes**
 * Update halo and interior restoring capability.  This was a significant update to support regional grid features and to allow further testing and development.  [#1110](https://github.com/CICE-Consortium/CICE/pull/1110)
-* Merge the infrastructure comm/mpi and comm/serial code, add CPP NO_MPI to support serial builds if MPI is not available, add gather/scatter unit tester.  [#1127](https://github.com/CICE-Consortium/CICE/pull/1127)[#1131](https://github.com/CICE-Consortium/CICE/pull/1131)
+* Merge the infrastructure comm/mpi and comm/serial code, add CPP NO_MPI to support serial builds if MPI is not available, add gather/scatter unit tester.  [#1127](https://github.com/CICE-Consortium/CICE/pull/1127) [#1131](https://github.com/CICE-Consortium/CICE/pull/1131)
 
 **Bug fixes**
 * Updates and bug fixes for CMIP7 output [#1088](https://github.com/CICE-Consortium/CICE/pull/1088)
