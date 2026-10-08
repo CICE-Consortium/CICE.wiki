@@ -276,7 +276,7 @@ _Kay, J. E., Deser, C., Phillips, A., Mai, A., Hannay, C., Strand, G., Arblaster
 ### _**SNICAR optical properties:**_
 These input files are associated with the SNICAR derived optical properties for use in the delta-Eddington radiation in CICE/Icepack.  The optical data was moved into the Icepack code to avoid having to read a file inside the Icepack columnphysics, so snicar_optics_5bnd_snow_and_aerosols.nc is no longer needed for Icepack or CICE.  However, snicar_drdt_bst_fit_60_c04262019.nc is still used in some options of the snow physics.
 
-### FTP from the command line
+## FTP from the command line
 The file for generating [50 years of gx1 forcing data](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#core-ii-forcing) is available from an anonymous FTP. You can click the URL listed above or access the file from the command line using the following commands:
 
 ```
