@@ -16,21 +16,21 @@ File name | size | DOI and download link | compatible code versions | date added
 | CICE gx3 WW3<br>forcing files | 2.9 Mb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.3728360.svg)](https://doi.org/10.5281/zenodo.3728360) | CICE6.1.0+ | +Dec,2019 | [more info](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#ww3-forcing) |
 | CICE gx3 NCAR_bulk<br>forcing files | 428 Mb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.3728362.svg)](https://doi.org/10.5281/zenodo.3728362) | All | | [more info](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#ncar_bulk-forcing) |
 |**gx1 Datasets**| | | | |
-| CICE gx1 grid and initial condition files | 231 Mb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.5208241.svg)](https://doi.org/10.5281/zenodo.5208241) | CICE6.2+ | +Aug,2021 | [more info](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#grid-and-initial-condition-files-1) |
-| CICE gx1 JRA55do<br>forcing files<br>split by year | 40 Gb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.8118062.svg)](https://doi.org/10.5281/zenodo.8118062) | CICE6.4.2+ | +Jul,2023 | [more info](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#jra55-forcing-1) |
-| CICE gx1 JRA55<br>forcing files<br>split by year | 38 Gb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.4601646.svg)](https://doi.org/10.5281/zenodo.4601646) | CICE6.1.1+ | +Mar,2020 | [more info](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#jra55-forcing-1) |
-| CICE gx1 JRA55<br>forcing files<br>multi-year tar file | 38 Gb |[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.3731014.svg)](https://doi.org/10.5281/zenodo.3731014) | CICE6.1.1+ | +Mar,2020 | [more info](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#jra55-forcing-1) |
+| CICE gx1 grid and initial condition files | 231 Mb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.5208241.svg)](https://doi.org/10.5281/zenodo.5208241) | CICE6.2+ | +Aug,2021 | [more info](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#grid-and-initial-condition-files) |
+| CICE gx1 JRA55do<br>forcing files<br>split by year | 40 Gb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.8118062.svg)](https://doi.org/10.5281/zenodo.8118062) | CICE6.4.2+ | +Jul,2023 | [more info](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#jra55-forcing) |
+| CICE gx1 JRA55<br>forcing files<br>split by year | 38 Gb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.4601646.svg)](https://doi.org/10.5281/zenodo.4601646) | CICE6.1.1+ | +Mar,2020 | [more info](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#jra55-forcing) |
+| CICE gx1 JRA55<br>forcing files<br>multi-year tar file | 38 Gb |[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.3731014.svg)](https://doi.org/10.5281/zenodo.3731014) | CICE6.1.1+ | +Mar,2020 | [more info](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#jra55-forcing) |
 | CICE gx1 WOA<br>forcing files | 17 Mb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.3728600.svg)](https://doi.org/10.5281/zenodo.3728600) | All | | [more info](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#woa-forcing) |
 | CICE gx1 COREII<br>forcing files | 18 Gb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.3731012.svg)](https://doi.org/10.5281/zenodo.3731012) | -CICE6.3.0 | -Oct,2021 | [more info](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#core-ii-forcing) |
 | CESM slab ocean forcing | 24 MB | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.4660188.svg)](https://doi.org/10.5281/zenodo.4660188) | CICE6.1+ | +Apr,2021 | [more info](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#cesm-slab-ocean-model-forcing) |
 |**tx1 Datasets**| | | | |
-| CICE tx1 grid and initial condition files | 871 Kb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.4670721.svg)](https://doi.org/10.5281/zenodo.4670721) | CICE6.0.2+ | +May,2020 | [more info](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#grid-files) |
-| CICE tx1 JRA55do<br>forcing files<br>split by year | 28 Gb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.8118183.svg)](https://doi.org/10.5281/zenodo.8118183) | CICE6.4.2+ | +Jul,2023 | [more info](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#jra55-forcing-2) |
-| CICE tx1 JRA55<br>forcing files<br>split by year| 28 Gb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.10045026.svg)](https://doi.org/10.5281/zenodo.10045026) | CICE6.4.2+ | +Sep,2023 | [more info](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#jra55-forcing-2) |
-| CICE tx1 JRA55<br>forcing files<br>multi-year tar file | 28 Gb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.10044769.svg)](https://doi.org/10.5281/zenodo.10044769) | CICE6.4.2+ | +Sep,2023 | [more info](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#jra55-forcing-2) |
+| CICE tx1 grid and initial condition files | 871 Kb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.4670721.svg)](https://doi.org/10.5281/zenodo.4670721) | CICE6.0.2+ | +May,2020 | [more info](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#grid-and-initial-condition-files) |
+| CICE tx1 JRA55do<br>forcing files<br>split by year | 28 Gb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.8118183.svg)](https://doi.org/10.5281/zenodo.8118183) | CICE6.4.2+ | +Jul,2023 | [more info](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#jra55-forcing) |
+| CICE tx1 JRA55<br>forcing files<br>split by year| 28 Gb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.10045026.svg)](https://doi.org/10.5281/zenodo.10045026) | CICE6.4.2+ | +Sep,2023 | [more info](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#jra55-forcing) |
+| CICE tx1 JRA55<br>forcing files<br>multi-year tar file | 28 Gb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.10044769.svg)](https://doi.org/10.5281/zenodo.10044769) | CICE6.4.2+ | +Sep,2023 | [more info](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#jra55-forcing) |
 |**tx1m Datasets**| | | | |
-| CICE tx1m grid file | 2 Mb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23074022.svg)](https://doi.org/10.5281/zenodo.23074022) | CICE6.6.4+ | +Oct, 2026 | [more info](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#grid-files) |
-| CICE tx1m JRA55do<br>2005 forcing file<br> | 5.8 Gb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23074421.svg)](https://doi.org/10.5281/zenodo.23074421) | CICE6.6.4+ | +Oct, 2026 | [more info](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#jra55-forcing-2) |
+| CICE tx1m grid file | 2 Mb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23074022.svg)](https://doi.org/10.5281/zenodo.23074022) | CICE6.6.4+ | +Oct, 2026 | [more info](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#grid-and-initial-condition-files) |
+| CICE tx1m JRA55do<br>2005 forcing file<br> | 5.8 Gb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23074421.svg)](https://doi.org/10.5281/zenodo.23074421) | CICE6.6.4+ | +Oct, 2026 | [more info](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#jra55-forcing) |
 |**Resolution Independent Datasets**| | | | |
 | CICE and Icepack SNICAR optical properties | 378 Kb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.5208209.svg)](https://doi.org/10.5281/zenodo.5208209) | CICE6.2+ | +Jan,2021 | [more info] |
 
@@ -227,9 +227,9 @@ inputdata = '/glade/p/cesm/pcwg_dev/'
 The gx3 grid is nominal three-degree resolution. Grid and kmt file are provided in binary and netcdef format in the grid tar file. Initial conditions are also available.
 ### _**gx1 datasets:**_
 The gx1 grid is nominal one-degree resolution. Grid, kmt, and mask weight files are provided in the grid tar file. Initial conditions are also available.
-## _**tx1 datasets:**_
+### _**tx1 datasets:**_
 The tx1 grid is nominal one-degree resolution on a tripole grid. Grid and kmt files in binary format are provided in the grid tar file. A single initial condition file is provided.
-## _**tx1m datasets:**_
+### _**tx1m datasets:**_
 The tx1m grid is nominal one-degree resolution on a tripole grid in the MOM supergrid netcdf format. Grid and kmt file are provided in the grid tar file.  No initial condition file is provided, internal initial conditions can be used (ice_ic='none').
 
 
@@ -265,13 +265,13 @@ COREII (Large and Yeager 2009) of forcing data for five years (2005-2009) are av
 
 _Large, W.G. and S.G. Yeager (2009).The global climatology of an interannually varying air-sea flux data set. Climate Dynamics, 33, 341-364. https://doi.org/10.1007/s00382-008-0441-3_
 
-#### _**CESM Slab Ocean Model Forcing:**_
+### _**CESM Slab Ocean Model Forcing:**_
 This forcing was derived from the CESM1 Large Ensemble piControl run (Kay et al. 2015 from years 402--1503. A monthly mean climatology is created for mixed-layer depth and q-flux forcing from the POP ocean component.
 
 _Kay, J. E., Deser, C., Phillips, A., Mai, A., Hannay, C., Strand, G., Arblaster, J., Bates, S., Danabasoglu, G., Edwards, J., Holland, M. Kushner, P., Lamarque, J.-F., Lawrence, D., Lindsay, K., Middleton, A., Munoz, E., Neale, R., Oleson, K., Polvani, L., and M. Vertenstein (2015), The Community Earth System Model (CESM) Large Ensemble Project: A Community Resource for Studying Climate Change in the Presence of Internal Climate Variability, Bulletin of the American Meteorological Society, doi: 10.1175/BAMS-D-13-00255.1, 96, 1333-1349_
  
 #### _**Additional Years:**_
-If more than 5 years of gx1 forcing data are required for your work, information and instructions about how users can generate 50 years of forcing data can also be found at ftp://ftp.cgd.ucar.edu/archive/Model-Data/CICE/gx1_50yr_scrip.tar.gz. These data will not be arranged in the directory structure described below and the user is responsible for arranging files appropriately.  The Consortium recommends against using the stand-alone configuration for scientific studies.  See the [FAQ](https://github.com/CICE-Consortium/About-Us/wiki/FAQ-(Frequently-Asked-Questions)#stand-alone-configuration-and-forcing).
+If more than 5 years of forcing data are required for your work, information and instructions about how users can generate 50 years of forcing data can be found at ftp://ftp.cgd.ucar.edu/archive/Model-Data/CICE/gx1_50yr_scrip.tar.gz. These data will not be arranged in the directory structure described below and the user is responsible for arranging files appropriately.  There are also scripts available in the CICE repository under configuration/tools to generate forcing datasets from CICE grids.  The Consortium recommends against using the stand-alone configuration for scientific studies.  See the [FAQ](https://github.com/CICE-Consortium/About-Us/wiki/FAQ-(Frequently-Asked-Questions)#stand-alone-configuration-and-forcing).
 
 ### FTP from the command line
 The file for generating [50 years of gx1 forcing data](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#core-ii-forcing) is available from an anonymous FTP. You can click the URL listed above or access the file from the command line using the following commands:
