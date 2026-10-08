@@ -30,6 +30,10 @@ File name | size | DOI and download link | compatible code versions | date added
 | CICE tx1 JRA55<br>forcing files<br>multi-year tar file | 28 Gb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.10044769.svg)](https://doi.org/10.5281/zenodo.10044769) | CICE6.4.2+ | +Sep,2023 | [more info](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#jra55-forcing-2) |
 |**Resolution Independent Datasets**| | | | |
 | CICE and Icepack SNICAR optical properties | 378 Kb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.5208209.svg)](https://doi.org/10.5281/zenodo.5208209) | CICE6.2+ | +Jan,2021 | [more info] |
+|**tx1m Datasets**| | | | |
+| CICE tx1m grid file | 2 Mb | [![DOI](https://doi.org/10.5281/zenodo.23074022.svg)](https://doi.org/10.5281/zenodo.23074022) | CICE6.6.4+ | +Oct, 2026 | [more info](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#grid-files) |
+| CICE tx1m JRA55do<br>2005 forcing file<br> | 5.8 Gb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23074421.svg)](https://doi.org/10.5281/zenodo.23074421) | CICE6.6.4+ | +Oct, 2026 | [more info](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#jra55-forcing-2) |
+
 
 ### Downloading data from Zenodo
 1. Click on the DOI link from the [file availability table](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#file-availability).
