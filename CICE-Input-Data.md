@@ -221,9 +221,19 @@ inputdata = '/glade/p/cesm/pcwg_dev/'
 ```
 
 # Descriptions of Tar files
-## _**gx3 datasets:**_
-### _**Grid and Initial Condition files:**_
-The gx3 grid is nominal three-degree resolution. Grid and kmt file are provided in the grid tar file. Initial conditions are also available.
+
+## _**Grid and Initial Condition files:**_
+### _**gx3 datasets:**_
+The gx3 grid is nominal three-degree resolution. Grid and kmt file are provided in binary and netcdef format in the grid tar file. Initial conditions are also available.
+### _**gx1 datasets:**_
+The gx1 grid is nominal one-degree resolution. Grid, kmt, and mask weight files are provided in the grid tar file. Initial conditions are also available.
+## _**tx1 datasets:**_
+The tx1 grid is nominal one-degree resolution on a tripole grid. Grid and kmt files in binary format are provided in the grid tar file. A single initial condition file is provided.
+## _**tx1m datasets:**_
+The tx1m grid is nominal one-degree resolution on a tripole grid in the MOM supergrid netcdf format. Grid and kmt file are provided in the grid tar file.  No initial condition file is provided, internal initial conditions can be used (ice_ic='none').
+
+
+## _**Forcing files:**_
 ### _**JRA55 forcing:**_
 The original JRA55 forcing [Kobayashi et al. 2015](https://doi.org/10.2151/jmsj.2015-001) is the operational product from the Japanese Meteorological Agency. The JRA55do forcing (Tsujino et. al 2018) is a corrected version specifically for coupled sea ice-ocean simulations. The JRA55 and JRA55do files are 8x daily data (every 3hr) by year with the following fields: X-ward wind (wndewd; m/s), Y-ward wind (wndnwd; m/s), Specific Humidity (spchmd; kg/kg), Air Temperature (airtmp; K), Total Precipitation (ttlpcp; kg/(m2*s) ), Downward Surface Longwave (dlwsfc; W/m2), and Downward Surface Shortwave (glbrad; W/m2). As a result, there is no need for monthly files or cloud fraction when using the JRA55 or JRA55do forcing. Five years (2005-2009) of forcing data are available. **If you publish a paper using the JRA55 or JRA55do dataset *please* be sure to cite the appropriate paper.** 
 
@@ -245,19 +255,6 @@ _WAVEWATCH III Development Group. (2016). User manual and system documentation o
 ### _**NCAR_bulk forcing:**_
 NCAR_bulk forcing files are are available for one year (1997). Fields available 4x daily (every 6hr) at 10 meters above the surface for: zonal (u_10; m/s) and meridional (v_10; m/s) wind, specific humidity (q_10; kg/kg), air temperature (t_10; K), and air density (dn_10; kg/m3). Fields available monthly are: cloud forcing (cldf), precipitation (prec), and downward shortwave radiation (swdn; W/m2). The cloud forcing is a fraction between 0 and 1. It is not used directly in the sea ice physics, but to generate forcing fields such as downwelling longwave and shortwave radiation at the surface. In fully coupled runs the radiation is directly passed instead of cldf. The precipitation units can be set in the namelist. Precipitation is often just liquid precipitation that is converted to snow in cold enough temperatures, but the model can handle both liquid and solid precipitation. In fully coupled runs the atmospheric model provides the precipitation fields. In our test configurations the shortwave downward forcing is provided as a single value and then divided into 4 wavelength bands. In fully coupled runs, the bands are passed directly.
 
-## _**gx1 datasets:**_
-### _**Grid and Initial Condition files:**_
-The gx1 grid is nominal one-degree resolution. Grid, kmt, and mask weight files are provided in the grid tar file. Initial conditions are also available.
-### _**JRA55 forcing:**_
-
-The original JRA55 forcing [Kobayashi et al. 2015](https://doi.org/10.2151/jmsj.2015-001) is the operational product from the Japanese Meteorological Agency. The JRA55do forcing (Tsujino et. al 2018) is a corrected version specifically for coupled sea ice-ocean simulations. The JRA55 and JRA55do files are 8x daily data (every 3hr) by year with the following fields: X-ward wind (wndewd; m/s), Y-ward wind (wndnwd; m/s), Specific Humidity (spchmd; kg/kg), Air Temperature (airtmp; K), Total Precipitation (ttlpcp; kg/(m2*s) ), Downward Surface Longwave (dlwsfc; W/m2), and Downward Surface Shortwave (glbrad; W/m2). As a result, there is no need for monthly files or cloud fraction when using the JRA55 or JRA55do forcing. Five years (2005-2009) of forcing data are available. **If you publish a paper using the JRA55 or JRA55do dataset *please* be sure to cite the appropriate paper.** 
-
-_Kobayashi, S., Y. Ota, Y. Harada, A. Ebita, M. Moriya, H. Onoda, K. Onogi, H. Kamahori, C. Kobayashi, H. Endo, K. Miyaoka, K. Takahashi
-The JRA-55 reanalysis: general specifications and basic characteristics
-J. Meteor. Soc. Jpn, 93 (2015), pp. 5-48. https://doi.org/10.2151/jmsj.2015-001_
-
-_Tsujino, H., S. Urakawa, H. Nakano, R.J. Small, W.M. Kim, S.G. Yeager, et al. (2018). JRA‐55 based surface dataset for driving ocean–sea‐ice models (JRA55‐do). Ocean Modelling. https://doi.org/10.1016/j.ocemod.2018.07.002_ 
-
 ### _**WOA forcing:**_
 Monthly climatological nitrate and silicate concentration (mmol/m3) derived from the World Ocean Atlas and necessary for biogeochemical forcing.
 
@@ -275,25 +272,6 @@ _Kay, J. E., Deser, C., Phillips, A., Mai, A., Hannay, C., Strand, G., Arblaster
  
 #### _**Additional Years:**_
 If more than 5 years of gx1 forcing data are required for your work, information and instructions about how users can generate 50 years of forcing data can also be found at ftp://ftp.cgd.ucar.edu/archive/Model-Data/CICE/gx1_50yr_scrip.tar.gz. These data will not be arranged in the directory structure described below and the user is responsible for arranging files appropriately.  The Consortium recommends against using the stand-alone configuration for scientific studies.  See the [FAQ](https://github.com/CICE-Consortium/About-Us/wiki/FAQ-(Frequently-Asked-Questions)#stand-alone-configuration-and-forcing).
-
-## _**tx1 datasets:**_
-### _**Grid and initial condition files:**_
-The tx1 grid is nominal one-degree resolution on a tripole grid. Grid and kmt file are provided in the grid tar file. A single initial condition file is provided.
-
-## _**tx1m datasets:**_
-### _**Grid files:**_
-The tx1m grid is nominal one-degree resolution on a tripole grid in the MOM supergrid netcdf format. Grid and kmt file are provided in the grid tar file. 
-
-
-### _**JRA55 forcing:**_
-
-The original JRA55 forcing [Kobayashi et al. 2015](https://doi.org/10.2151/jmsj.2015-001) is the operational product from the Japanese Meteorological Agency. The JRA55do forcing (Tsujino et. al 2018) is a corrected version specifically for coupled sea ice-ocean simulations. The JRA55 and JRA55do files are 8x daily data (every 3hr) by year with the following fields: X-ward wind (wndewd; m/s), Y-ward wind (wndnwd; m/s), Specific Humidity (spchmd; kg/kg), Air Temperature (airtmp; K), Total Precipitation (ttlpcp; kg/(m2*s) ), Downward Surface Longwave (dlwsfc; W/m2), and Downward Surface Shortwave (glbrad; W/m2). As a result, there is no need for monthly files or cloud fraction when using the JRA55 or JRA55do forcing. Five years (2005-2009) of forcing data are available. **If you publish a paper using the JRA55 or JRA55do dataset *please* be sure to cite the appropriate paper.** 
-
-_Kobayashi, S., Y. Ota, Y. Harada, A. Ebita, M. Moriya, H. Onoda, K. Onogi, H. Kamahori, C. Kobayashi, H. Endo, K. Miyaoka, K. Takahashi
-The JRA-55 reanalysis: general specifications and basic characteristics
-J. Meteor. Soc. Jpn, 93 (2015), pp. 5-48. https://doi.org/10.2151/jmsj.2015-001_
-
-_Tsujino, H., S. Urakawa, H. Nakano, R.J. Small, W.M. Kim, S.G. Yeager, et al. (2018). JRA‐55 based surface dataset for driving ocean–sea‐ice models (JRA55‐do). Ocean Modelling. https://doi.org/10.1016/j.ocemod.2018.07.002_
 
 ### FTP from the command line
 The file for generating [50 years of gx1 forcing data](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#core-ii-forcing) is available from an anonymous FTP. You can click the URL listed above or access the file from the command line using the following commands:
