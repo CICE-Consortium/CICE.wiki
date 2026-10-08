@@ -161,6 +161,10 @@ inputdata = '/glade/p/cesm/pcwg_dev/'
                   JRA55do_tx1_03hr_forcing_2007.nc
                   JRA55do_tx1_03hr_forcing_2008.nc
                   JRA55do_tx1_03hr_forcing_2009.nc
+          tx1m/
+            JRA55do/
+               8XDAILY/
+                  JRA55do_03hr_forcing_tx1m_2005.nc
           snicar_drdt_bst_fit_60_c04262019.nc
           snicar_optics_5bnd_snow_and_aerosols.nc
       grid/
@@ -179,6 +183,9 @@ inputdata = '/glade/p/cesm/pcwg_dev/'
              grid_tx1.bin
              kmt_tx1.bin
              tx1_bathy.nc
+          tx1m/
+             ocean_hgrid_tx1m.nc
+             kmt_tx1m.nc
        ic/
           gx1/
              iced_gx1_v5.nc
@@ -271,7 +278,12 @@ If more than 5 years of gx1 forcing data are required for your work, information
 
 ## _**tx1 datasets:**_
 ### _**Grid and initial condition files:**_
-The tx3 grid is nominal one-degree resolution on a tripole grid. Grid and kmt file are provided in the grid tar file. A single initial condition file is provided.
+The tx1 grid is nominal one-degree resolution on a tripole grid. Grid and kmt file are provided in the grid tar file. A single initial condition file is provided.
+
+## _**tx1m datasets:**_
+### _**Grid files:**_
+The tx1m grid is nominal one-degree resolution on a tripole grid in the MOM supergrid netcdf format. Grid and kmt file are provided in the grid tar file. 
+
 
 ### _**JRA55 forcing:**_
 
