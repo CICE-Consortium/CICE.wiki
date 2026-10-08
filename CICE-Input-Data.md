@@ -243,6 +243,9 @@ J. Meteor. Soc. Jpn, 93 (2015), pp. 5-48. https://doi.org/10.2151/jmsj.2015-001_
 
 _Tsujino, H., S. Urakawa, H. Nakano, R.J. Small, W.M. Kim, S.G. Yeager, et al. (2018). JRA‐55 based surface dataset for driving ocean–sea‐ice models (JRA55‐do). Ocean Modelling. https://doi.org/10.1016/j.ocemod.2018.07.002_ 
 
+#### _**Additional Years:**_
+If more than 5 years of forcing data are required for your work, information and instructions about how users can generate 50 years of forcing data can be found at ftp://ftp.cgd.ucar.edu/archive/Model-Data/CICE/gx1_50yr_scrip.tar.gz. These data will not be arranged in the directory structure described below and the user is responsible for arranging files appropriately.  There are also scripts available in the CICE repository under configuration/tools to generate forcing datasets from CICE grids.  The Consortium recommends against using the stand-alone configuration for scientific studies.  See the [FAQ](https://github.com/CICE-Consortium/About-Us/wiki/FAQ-(Frequently-Asked-Questions)#stand-alone-configuration-and-forcing).
+
 ### _**WW3 forcing:**_
 Surface ocean wave forcing derived from the Wavewatch III (WW3) model. This is a single day of the wave spectral forcing (efreq; m2*s) that is necessary for the floe size distribution (FSD) within CICE. It is provided only for testing purposes and should not be used for publications. Users should produce their own spectral wave input. The data were derived from the wave-ice coupled run described in the following paper.
 
@@ -269,9 +272,6 @@ _Large, W.G. and S.G. Yeager (2009).The global climatology of an interannually v
 This forcing was derived from the CESM1 Large Ensemble piControl run (Kay et al. 2015 from years 402--1503. A monthly mean climatology is created for mixed-layer depth and q-flux forcing from the POP ocean component.
 
 _Kay, J. E., Deser, C., Phillips, A., Mai, A., Hannay, C., Strand, G., Arblaster, J., Bates, S., Danabasoglu, G., Edwards, J., Holland, M. Kushner, P., Lamarque, J.-F., Lawrence, D., Lindsay, K., Middleton, A., Munoz, E., Neale, R., Oleson, K., Polvani, L., and M. Vertenstein (2015), The Community Earth System Model (CESM) Large Ensemble Project: A Community Resource for Studying Climate Change in the Presence of Internal Climate Variability, Bulletin of the American Meteorological Society, doi: 10.1175/BAMS-D-13-00255.1, 96, 1333-1349_
- 
-#### _**Additional Years:**_
-If more than 5 years of forcing data are required for your work, information and instructions about how users can generate 50 years of forcing data can be found at ftp://ftp.cgd.ucar.edu/archive/Model-Data/CICE/gx1_50yr_scrip.tar.gz. These data will not be arranged in the directory structure described below and the user is responsible for arranging files appropriately.  There are also scripts available in the CICE repository under configuration/tools to generate forcing datasets from CICE grids.  The Consortium recommends against using the stand-alone configuration for scientific studies.  See the [FAQ](https://github.com/CICE-Consortium/About-Us/wiki/FAQ-(Frequently-Asked-Questions)#stand-alone-configuration-and-forcing).
 
 ### FTP from the command line
 The file for generating [50 years of gx1 forcing data](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#core-ii-forcing) is available from an anonymous FTP. You can click the URL listed above or access the file from the command line using the following commands:
