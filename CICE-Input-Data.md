@@ -32,7 +32,7 @@ File name | size | DOI and download link | compatible code versions | date added
 | CICE tx1m grid file | 2 Mb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23074022.svg)](https://doi.org/10.5281/zenodo.23074022) | CICE6.6.4+ | +Oct, 2026 | [more info](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#grid-and-initial-condition-files) |
 | CICE tx1m JRA55do<br>2005 forcing file<br> | 5.8 Gb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23074421.svg)](https://doi.org/10.5281/zenodo.23074421) | CICE6.6.4+ | +Oct, 2026 | [more info](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#jra55-forcing) |
 |**Resolution Independent Datasets**| | | | |
-| CICE and Icepack SNICAR optical properties | 378 Kb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.5208209.svg)](https://doi.org/10.5281/zenodo.5208209) | CICE6.2+ | +Jan,2021 | [more info] |
+| CICE and Icepack SNICAR optical properties | 378 Kb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.5208209.svg)](https://doi.org/10.5281/zenodo.5208209) | CICE6.2+ | +Jan,2021 | [more info](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#snicar-optical-properties) |
 
 
 ### Downloading data from Zenodo
@@ -274,7 +274,7 @@ This forcing was derived from the CESM1 Large Ensemble piControl run (Kay et al.
 _Kay, J. E., Deser, C., Phillips, A., Mai, A., Hannay, C., Strand, G., Arblaster, J., Bates, S., Danabasoglu, G., Edwards, J., Holland, M. Kushner, P., Lamarque, J.-F., Lawrence, D., Lindsay, K., Middleton, A., Munoz, E., Neale, R., Oleson, K., Polvani, L., and M. Vertenstein (2015), The Community Earth System Model (CESM) Large Ensemble Project: A Community Resource for Studying Climate Change in the Presence of Internal Climate Variability, Bulletin of the American Meteorological Society, doi: 10.1175/BAMS-D-13-00255.1, 96, 1333-1349_
 
 ### _**SNICAR optical properties:**_
-These input files are associated with the SNICAR derived optical properties for use in the delta-Eddington radiation in CICE/Icepack.
+These input files are associated with the SNICAR derived optical properties for use in the delta-Eddington radiation in CICE/Icepack.  The optical data was moved into the Icepack code to avoid having to read a file inside the Icepack columnphysics, so snicar_optics_5bnd_snow_and_aerosols.nc is no longer needed for Icepack or CICE.  However, snicar_drdt_bst_fit_60_c04262019.nc is still used in some options of the snow physics.
 
 ### FTP from the command line
 The file for generating [50 years of gx1 forcing data](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#core-ii-forcing) is available from an anonymous FTP. You can click the URL listed above or access the file from the command line using the following commands:
