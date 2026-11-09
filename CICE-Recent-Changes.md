@@ -12,9 +12,11 @@ Since the last release, the directory structure of the communication infrastruct
 
 There are also some significant changes to support regional grids via updates to boundary conditions, boundary restoring, and interior restoring.  Work on regional grid capabilities continue.
 
-Results with calc_Tsfc=.false. have changed with a new flux limiter in Icepack.  snow and bgc configuration answers have changed due to enforcement of the minimum snow grain radius.  Configurations with C and CD grids have changed answers because the rheology term is now set to zero for very low ice concentrations in those cases.
+Configurations with C and CD grids have changed answers because the rheology term is now set to zero for very low ice concentrations, more closely approximating free drift. This is an optional setting for EVP on B-grids.
 
-A new EVP option sets the internal ice stress term to zero in low-ice conditions, more closely approximating free drift.
+Direct ice-ocean coupling on cell faces is now available for C- and CD-grids.
+
+Results with calc_Tsfc=.false. have changed with a new flux limiter in Icepack. Advanced snow physics and BGC configuration answers have changed due to enforcement of the minimum snow grain radius. Other bug fixes affect MOM supergrid, non-normal flow rule, and some regional-domain configurations. 
 
 **Major Changes**
 * Update halo and interior restoring capability.  This was a significant update to support regional grid features and to allow further testing and development.  [#1110](https://github.com/CICE-Consortium/CICE/pull/1110)
