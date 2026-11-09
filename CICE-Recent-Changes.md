@@ -25,15 +25,15 @@ A new EVP option sets the internal ice stress term to zero in low-ice conditions
 
 **Bug fixes**
 * Updates and bug fixes for CMIP7 output [#1088](https://github.com/CICE-Consortium/CICE/pull/1088)
-* Update Icepack to enforce minimum snow grain radius.  **This changes answers for snow and bgc configurations.** [#1089](https://github.com/CICE-Consortium/CICE/pull/1089)
+* Update Icepack to enforce minimum snow grain radius.  **Changes answers for snow and bgc configurations.** [#1089](https://github.com/CICE-Consortium/CICE/pull/1089)
 * Initialize worka for the 'sifb' history output [#1092](https://github.com/CICE-Consortium/CICE/pull/1092)
-* Update Icepack to add conductive flux limiting for vertical thermodynamics.  **This changes answers for calc_Tsfc=.false.** [#1130](https://github.com/CICE-Consortium/CICE/pull/1130)
-* Fix the rotation angles in MOM supergrid [#1128](https://github.com/CICE-Consortium/CICE/pull/1128)
+* Update Icepack to add conductive flux limiting for vertical thermodynamics.  **Changes answers for calc_Tsfc=.false.** [#1130](https://github.com/CICE-Consortium/CICE/pull/1130)
+* Fix the rotation angles in MOM supergrid. **Changes answers for MOM supergrid cases** [#1128](https://github.com/CICE-Consortium/CICE/pull/1128)
 * Reduce number of icepack_warnings_flush calls, which were slowing down threaded cases. [#1137](https://github.com/CICE-Consortium/CICE/pull/1137)
-* Fix inconsistent ridging and opening coefficients for (E)VP rheologies using non-normal flow rules [#1138](https://github.com/CICE-Consortium/CICE/pull/1138) [#1153](https://github.com/CICE-Consortium/CICE/pull/1153)
-* Set state to zero in corners where transport has removed all ice [#1149](https://github.com/CICE-Consortium/CICE/pull/1149)
-* Initialize C- and CD-grid corner velocities in upwind transport [#1154](https://github.com/CICE-Consortium/CICE/pull/1154)
-* Update Icepack to fix melt pond, isotope and aerosol bugs.  **This changes answers level-ice pond, isotope and some bgc configurations.** [#1156](https://github.com/CICE-Consortium/CICE/pull/1156)
+* Fix inconsistent ridging and opening coefficients for (E)VP rheologies using non-normal flow rules  **Changes answers when the yield curve and plastic potential parameters differ** [#1138](https://github.com/CICE-Consortium/CICE/pull/1138) [#1153](https://github.com/CICE-Consortium/CICE/pull/1153)
+* Set state to zero in corners where transport has removed all ice **Changes answers for some regional grids** [#1149](https://github.com/CICE-Consortium/CICE/pull/1149)
+* Initialize C- and CD-grid corner velocities in upwind transport  **Changes answers for some C-/CD-grid cases**[#1154](https://github.com/CICE-Consortium/CICE/pull/1154)
+* Update Icepack to fix melt pond, isotope and aerosol bugs.  **Changes answers for level-ice pond, isotope and some bgc configurations.** [#1156](https://github.com/CICE-Consortium/CICE/pull/1156)
 
 **Enhancements**
 * Update derecho shared batch job submission [#1091](https://github.com/CICE-Consortium/CICE/pull/1091)
