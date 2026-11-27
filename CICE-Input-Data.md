@@ -14,6 +14,7 @@ File name | size | DOI and download link | compatible code versions | date added
 | CICE gx3 JRA55do<br>forcing files | 5.4 Gb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.8117763.svg)](https://doi.org/10.5281/zenodo.8117763) | CICE6.4.2+ | +Jul,2023 | [more info](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#jra55-forcing) |
 | CICE gx3 JRA55<br>forcing files | 3.7 Gb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.3728364.svg)](https://doi.org/10.5281/zenodo.3728364) | CICE6.0.2+ | +Oct,2019 | [more info](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#jra55-forcing) |
 | CICE gx3 WW3<br>forcing files | 2.9 Mb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.3728360.svg)](https://doi.org/10.5281/zenodo.3728360) | CICE6.1.0+ | +Dec,2019 | [more info](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#ww3-forcing) |
+| CICE gx3 WAM<br>forcing files | 14.8 Mb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24315918.svg)] | CICE6.1.0+ | +Dec,2019 | [more info](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#wam-forcing) |
 | CICE gx3 NCAR_bulk<br>forcing files | 428 Mb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.3728362.svg)](https://doi.org/10.5281/zenodo.3728362) | All | | [more info](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#ncar_bulk-forcing) |
 |**gx1 Datasets**| | | | |
 | CICE gx1 grid and initial condition files | 231 Mb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.5208241.svg)](https://doi.org/10.5281/zenodo.5208241) | CICE6.2+ | +Aug,2021 | [more info](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#grid-and-initial-condition-files) |
@@ -121,6 +122,7 @@ inputdata = '/glade/p/cesm/pcwg_dev/'
                   silicate_climatologyWOA_gx1v6f_20150107.nc
          gx3/
             ww3.20100101_efreq_remapgx3.nc
+            wam.20050101_efreq_wavefreq_time_remapgx3.nc
             NCAR_bulk/
                4XDAILY/
                   u_10.1997.data
@@ -254,6 +256,10 @@ _Roach, L.A., C.M. Bitz, C. Horvat, S.M. Dean. (2019). Advances in modelling int
 The WW3 model is documented in:
 
 _WAVEWATCH III Development Group. (2016). User manual and system documentation of WAVEWATCH III, version 5.16. Tech. Note 329, NOAA/NWS/NCEP/MMAB, College Park, MD, USA._
+
+### _**WAM forcing:**_
+Surface ocean wave forcing derived from the WAve Model (WAM). 
+
 
 ### _**NCAR_bulk forcing:**_
 NCAR_bulk forcing files are are available for one year (1997). Fields available 4x daily (every 6hr) at 10 meters above the surface for: zonal (u_10; m/s) and meridional (v_10; m/s) wind, specific humidity (q_10; kg/kg), air temperature (t_10; K), and air density (dn_10; kg/m3). Fields available monthly are: cloud forcing (cldf), precipitation (prec), and downward shortwave radiation (swdn; W/m2). The cloud forcing is a fraction between 0 and 1. It is not used directly in the sea ice physics, but to generate forcing fields such as downwelling longwave and shortwave radiation at the surface. In fully coupled runs the radiation is directly passed instead of cldf. The precipitation units can be set in the namelist. Precipitation is often just liquid precipitation that is converted to snow in cold enough temperatures, but the model can handle both liquid and solid precipitation. In fully coupled runs the atmospheric model provides the precipitation fields. In our test configurations the shortwave downward forcing is provided as a single value and then divided into 4 wavelength bands. In fully coupled runs, the bands are passed directly.
